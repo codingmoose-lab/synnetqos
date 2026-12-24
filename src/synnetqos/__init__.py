@@ -1,3 +1,3 @@
-"""SynNetQoS: A Transparent Simulation-Based Synthetic 4G/5G Dataset Generator for QoS and QoE Modeling."""
+# Reordering holds in simulated 5G NR receivers.
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
