@@ -1,0 +1,183 @@
+# Simulated NR downlink cells. The keys in [cell], [services] and [variations] are read by
+# simulators/nr_downlink/run_settings.cpp.
+
+[cell]
+# Band and slots
+carrier_ghz = 3.5
+bandwidth_mhz = 100
+resource_blocks = 273
+slot_ms = 0.5
+slot_pattern = "DDDSU"
+full_slot_elements = 132
+special_slot_elements = 84
+# Sites, users and radio link
+site_distance_m = 200
+transmit_power_dbm = 44
+beam_gain_db = 9
+noise_figure_db = 9
+layers = 2
+branches = 3
+speed_kmh = 3
+neighbour_activity = 0.5
+neighbour_on_slots = 4
+neighbour_band_parts = 4
+# HARQ and feedback
+harq_processes = 16
+max_transmissions = 4
+feedback_delay_slots = 1
+scheduling_delay_slots = 2
+decode_delay_us = 360
+missed_grant = 0.01
+missed_grant_as_ack = 0.01
+nack_as_ack = 0.001
+ack_as_nack = 0.01
+# Link adaptation and scheduling
+target_error_rate = 0.1
+link_margin_step_db = 0.5
+quality_period_slots = 10
+quality_delay_slots = 4
+scheduler = "delay"
+users_per_slot = 8
+packet_bytes = 1400
+header_bytes = 7
+# Run length
+warmup_s = 1
+measured_s = 20
+drain_s = 0.4
+reassembly_ms = 40
+
+# Traffic models of 3GPP TR 38.838.
+[services.vr]
+label = "Virtual reality"
+traffic = "video"
+rate_mbps = 30
+frames_per_second = 60
+frame_size_deviation = 0.105
+frame_size_low = 0.5
+frame_size_high = 1.5
+jitter_deviation_ms = 2
+jitter_limit_ms = 4
+delay_budget_ms = 10
+discard_ms = 10
+
+[services.gaming]
+label = "Cloud gaming"
+traffic = "video"
+rate_mbps = 30
+frames_per_second = 60
+frame_size_deviation = 0.105
+frame_size_low = 0.5
+frame_size_high = 1.5
+jitter_deviation_ms = 2
+jitter_limit_ms = 4
+delay_budget_ms = 15
+discard_ms = 15
+
+# Receive paths replayed over every cell: kind, timer in milliseconds, options.
+[receivers]
+main = [
+  "immediate 0",
+  "rlc_reordering 5",
+  "rlc_reordering 8",
+  "rlc_reordering 10",
+  "rlc_reordering 15",
+  "rlc_reordering 20",
+  "rlc_reordering 50",
+  "rlc_reordering 100",
+  "pdcp_reordering 4",
+  "pdcp_reordering 5",
+  "pdcp_reordering 8",
+  "pdcp_reordering 10",
+  "pdcp_reordering 15",
+  "pdcp_reordering 20",
+  "pdcp_reordering 50",
+  "pdcp_reordering 100",
+  "pdcp_reordering 8 numbered_at_transmission",
+  "pdcp_reordering 100 numbered_at_transmission",
+  "discard_notice 8",
+  "discard_notice 100",
+  "harq_indicator 100",
+  "harq_indicator 100 wait=3.5",
+  "harq_indicator 8 wait=3.5",
+  "decision_tree 8",
+  "decision_tree 100",
+  "fate_known 100",
+]
+timer_sweep = { kinds = ["rlc_reordering", "pdcp_reordering"], timers_ms = [0, 1, 2, 4, 5, 8, 10, 15, 20, 30, 40, 50, 60, 80, 100, 120, 140, 160, 180, 200], also = ["immediate 0"] }
+
+# Cells that train the release tree and supply the timer rule. No other experiment uses these seeds.
+[experiments.training]
+services = ["vr", "gaming"]
+users = [2, 4, 6, 8]
+first_seed = 1001
+cells = 60
+receivers = ["immediate 0"]
+holes = true
+
+[experiments.users]
+services = ["vr", "gaming"]
+users = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+first_seed = 101
+cells = 100
+receivers = "main"
+
+[experiments.timers]
+services = ["vr", "gaming"]
+users = [6]
+first_seed = 101
+cells = 100
+receivers = "timer_sweep"
+holes = true
+
+[experiments.variations]
+services = ["vr"]
+users = [6]
+first_seed = 101
+cells = 100
+receivers = "main"
+holes = true
+
+[variations]
+speed_30 = { label = "30 km/h", speed_kmh = 30 }
+rate_45 = { label = "45 Mbit/s", rate_mbps = 45 }
+frames_120 = { label = "120 frames/s", frames_per_second = 120 }
+pattern_10 = { label = "Slots DDDSUDDSUU", slot_pattern = "DDDSUDDSUU" }
+transmissions_2 = { label = "2 transmissions", max_transmissions = 2 }
+transmissions_3 = { label = "3 transmissions", max_transmissions = 3 }
+transmissions_8 = { label = "8 transmissions", max_transmissions = 8 }
+grants_missed_0p1 = { label = "0.1% missed grants", missed_grant = 0.001 }
+round_robin = { label = "Round-robin scheduler", scheduler = "round_robin" }
+proportional = { label = "Proportional fair", scheduler = "proportional" }
+no_discard = { label = "No discard", discard_ms = 0 }
+
+# One constant packet flow with a fixed loss probability, used to test the closed-form expressions.
+[experiments.constant_flow]
+first_seed = 1
+cells = 20
+timers_ms = [5, 10, 20, 50, 100, 200]
+losses_per_second = [0.2, 0.5, 1, 2, 5, 10, 20, 50]
+silences = true
+
+[constant_flow]
+traffic = "constant"
+packet_bytes = 200
+packet_interval_ms = 1
+users = 1
+slot_pattern = "F"
+max_transmissions = 1
+missed_grant = 0
+missed_grant_as_ack = 0
+nack_as_ack = 0
+ack_as_nack = 0
+discard_ms = 0
+delay_budget_ms = 10
+warmup_s = 1
+measured_s = 300
+drain_s = 1
+
+# One user whose deliveries are drawn packet by packet.
+[experiments.timeline]
+service = "vr"
+users = 6
+first_seed = 101
+receivers = ["rlc_reordering 100", "rlc_reordering 8", "pdcp_reordering 100", "pdcp_reordering 8"]

@@ -1,0 +1,2301 @@
+# Written by scripts/01_fit_release_tree.py from the training cells.
+
+[release_above]
+8 = 0.775761
+100 = 0.151786
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 7.610000
+left = 1
+right = 276
+lost_share = 0.034410
+holes = 263816
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 0.860000
+left = 2
+right = 181
+lost_share = 0.031218
+holes = 262828
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 2.750000
+left = 3
+right = 62
+lost_share = 0.129642
+holes = 52614
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 0.250000
+left = 4
+right = 5
+lost_share = 0.036201
+holes = 23093
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 1.000000
+holes = 416
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 2.250000
+left = 6
+right = 43
+lost_share = 0.018521
+holes = 22677
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 4.500000
+left = 7
+right = 24
+lost_share = 0.014698
+holes = 21091
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 6.500000
+left = 8
+right = 11
+lost_share = 0.040489
+holes = 1309
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 2.500000
+left = 9
+right = 10
+lost_share = 0.081897
+holes = 232
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.046296
+holes = 108
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.112903
+holes = 124
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 0.690500
+left = 12
+right = 19
+lost_share = 0.031569
+holes = 1077
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 8.500000
+left = 13
+right = 16
+lost_share = 0.018336
+holes = 709
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -0.973500
+left = 14
+right = 15
+lost_share = 0.048246
+holes = 228
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.000000
+holes = 102
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.087302
+holes = 126
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -2.425500
+left = 17
+right = 18
+lost_share = 0.004158
+holes = 481
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.019802
+holes = 101
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.000000
+holes = 380
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 1.250000
+left = 20
+right = 21
+lost_share = 0.057065
+holes = 368
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.086538
+holes = 104
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 2.102000
+left = 22
+right = 23
+lost_share = 0.045455
+holes = 264
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.009709
+holes = 103
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.068323
+holes = 161
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 0.750000
+left = 25
+right = 28
+lost_share = 0.012992
+holes = 19782
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -0.339500
+left = 26
+right = 27
+lost_share = 0.062016
+holes = 258
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.087838
+holes = 148
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.027273
+holes = 110
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 1.750000
+left = 29
+right = 36
+lost_share = 0.012344
+holes = 19524
+
+[[nodes]]
+feature = "most_grants"
+threshold = 0.500000
+left = 30
+right = 33
+lost_share = 0.010536
+holes = 17085
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 15.500000
+left = 31
+right = 32
+lost_share = 0.013314
+holes = 10515
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.017633
+holes = 4934
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.009497
+holes = 5581
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 1.042500
+left = 34
+right = 35
+lost_share = 0.006088
+holes = 6570
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.004677
+holes = 5131
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.011119
+holes = 1439
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 6.500000
+left = 37
+right = 40
+lost_share = 0.025010
+holes = 2439
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 10.500000
+left = 38
+right = 39
+lost_share = 0.080292
+holes = 274
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.040541
+holes = 148
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.126984
+holes = 126
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 0.524000
+left = 41
+right = 42
+lost_share = 0.018014
+holes = 2165
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.010593
+holes = 1416
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.032043
+holes = 749
+
+[[nodes]]
+feature = "recent_holes"
+threshold = 1.500000
+left = 44
+right = 57
+lost_share = 0.069357
+holes = 1586
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 7.500000
+left = 45
+right = 48
+lost_share = 0.049051
+holes = 1264
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 0.180000
+left = 46
+right = 47
+lost_share = 0.092466
+holes = 292
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.056250
+holes = 160
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.136364
+holes = 132
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 5.500000
+left = 49
+right = 50
+lost_share = 0.036008
+holes = 972
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.102804
+holes = 107
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 0.925000
+left = 51
+right = 54
+lost_share = 0.027746
+holes = 865
+
+[[nodes]]
+feature = "recent_holes"
+threshold = 0.500000
+left = 52
+right = 53
+lost_share = 0.017600
+holes = 625
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.005714
+holes = 350
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.032727
+holes = 275
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 17.500000
+left = 55
+right = 56
+lost_share = 0.054167
+holes = 240
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.081481
+holes = 135
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.019048
+holes = 105
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -0.690500
+left = 58
+right = 59
+lost_share = 0.149068
+holes = 322
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.225000
+holes = 120
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 0.640500
+left = 60
+right = 61
+lost_share = 0.103960
+holes = 202
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.110000
+holes = 100
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.098039
+holes = 102
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 11.250000
+left = 63
+right = 128
+lost_share = 0.202737
+holes = 29521
+
+[[nodes]]
+feature = "recent_holes"
+threshold = 1.500000
+left = 64
+right = 103
+lost_share = 0.585517
+holes = 6601
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 9.500000
+left = 65
+right = 80
+lost_share = 0.474095
+holes = 4227
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 3.750000
+left = 66
+right = 69
+lost_share = 0.656890
+holes = 1807
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 5.500000
+left = 67
+right = 68
+lost_share = 0.235849
+holes = 212
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.326733
+holes = 101
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.153153
+holes = 111
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 9.750000
+left = 70
+right = 75
+lost_share = 0.712853
+holes = 1595
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 4.750000
+left = 71
+right = 72
+lost_share = 0.792315
+holes = 1093
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.619048
+holes = 147
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 8.750000
+left = 73
+right = 74
+lost_share = 0.819239
+holes = 946
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.852006
+holes = 723
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.713004
+holes = 223
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 3.500000
+left = 76
+right = 77
+lost_share = 0.539841
+holes = 502
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.645161
+holes = 186
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 0.113000
+left = 78
+right = 79
+lost_share = 0.477848
+holes = 316
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.428571
+holes = 196
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.558333
+holes = 120
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 9.500000
+left = 81
+right = 92
+lost_share = 0.337603
+holes = 2420
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 16.500000
+left = 82
+right = 89
+lost_share = 0.519617
+holes = 1045
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 4.250000
+left = 83
+right = 86
+lost_share = 0.394366
+holes = 781
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -0.746000
+left = 84
+right = 85
+lost_share = 0.107843
+holes = 204
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.089109
+holes = 101
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.126214
+holes = 103
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 9.750000
+left = 87
+right = 88
+lost_share = 0.495667
+holes = 577
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.589189
+holes = 370
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.328502
+holes = 207
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 20.500000
+left = 90
+right = 91
+lost_share = 0.890152
+holes = 264
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.820312
+holes = 128
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.955882
+holes = 136
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 15.500000
+left = 93
+right = 96
+lost_share = 0.199273
+holes = 1375
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 9.250000
+left = 94
+right = 95
+lost_share = 0.437690
+holes = 329
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.521978
+holes = 182
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.333333
+holes = 147
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 9.750000
+left = 97
+right = 100
+lost_share = 0.124283
+holes = 1046
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 3.750000
+left = 98
+right = 99
+lost_share = 0.202811
+holes = 498
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.050955
+holes = 157
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.272727
+holes = 341
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 13.500000
+left = 101
+right = 102
+lost_share = 0.052920
+holes = 548
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.110092
+holes = 218
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.015152
+holes = 330
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 4.250000
+left = 104
+right = 107
+lost_share = 0.783909
+holes = 2374
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 6.500000
+left = 105
+right = 106
+lost_share = 0.397306
+holes = 297
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.478632
+holes = 117
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.344444
+holes = 180
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 8.750000
+left = 108
+right = 117
+lost_share = 0.839191
+holes = 2077
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 22.500000
+left = 109
+right = 116
+lost_share = 0.911817
+holes = 1134
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 8.500000
+left = 110
+right = 113
+lost_share = 0.900892
+holes = 1009
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 5.250000
+left = 111
+right = 112
+lost_share = 0.920424
+holes = 754
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.848101
+holes = 158
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.939597
+holes = 596
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 10.500000
+left = 114
+right = 115
+lost_share = 0.843137
+holes = 255
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.913907
+holes = 151
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.740385
+holes = 104
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 1.000000
+holes = 125
+
+[[nodes]]
+feature = "recent_holes"
+threshold = 2.500000
+left = 118
+right = 123
+lost_share = 0.751856
+holes = 943
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 8.500000
+left = 119
+right = 122
+lost_share = 0.667260
+holes = 562
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 13.500000
+left = 120
+right = 121
+lost_share = 0.752747
+holes = 364
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.708812
+holes = 261
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.864078
+holes = 103
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.510101
+holes = 198
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 13.500000
+left = 124
+right = 127
+lost_share = 0.876640
+holes = 381
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 6.500000
+left = 125
+right = 126
+lost_share = 0.836134
+holes = 238
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.904412
+holes = 136
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.745098
+holes = 102
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.944056
+holes = 143
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 25.250000
+left = 129
+right = 178
+lost_share = 0.092496
+holes = 22920
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 7.500000
+left = 130
+right = 147
+lost_share = 0.079446
+holes = 22594
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 14.500000
+left = 131
+right = 144
+lost_share = 0.269033
+holes = 2338
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 13.750000
+left = 132
+right = 137
+lost_share = 0.211584
+holes = 2089
+
+[[nodes]]
+feature = "recent_holes"
+threshold = 2.500000
+left = 133
+right = 136
+lost_share = 0.388669
+holes = 759
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 6.500000
+left = 134
+right = 135
+lost_share = 0.319018
+holes = 652
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.515021
+holes = 233
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.210024
+holes = 419
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.813084
+holes = 107
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 16.250000
+left = 138
+right = 141
+lost_share = 0.110526
+holes = 1330
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 6.500000
+left = 139
+right = 140
+lost_share = 0.153949
+holes = 747
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.207595
+holes = 395
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.093750
+holes = 352
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 5.500000
+left = 142
+right = 143
+lost_share = 0.054889
+holes = 583
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.119403
+holes = 134
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.035635
+holes = 449
+
+[[nodes]]
+feature = "recent_holes"
+threshold = 1.500000
+left = 145
+right = 146
+lost_share = 0.751004
+holes = 249
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.587786
+holes = 131
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.932203
+holes = 118
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 13.500000
+left = 148
+right = 163
+lost_share = 0.057563
+holes = 20256
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 13.750000
+left = 149
+right = 156
+lost_share = 0.133159
+holes = 4596
+
+[[nodes]]
+feature = "recent_holes"
+threshold = 1.500000
+left = 150
+right = 153
+lost_share = 0.250568
+holes = 1321
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 12.250000
+left = 151
+right = 152
+lost_share = 0.217984
+holes = 1101
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.309309
+holes = 333
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.178385
+holes = 768
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 8.500000
+left = 154
+right = 155
+lost_share = 0.413636
+holes = 220
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.546218
+holes = 119
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.257426
+holes = 101
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 16.500000
+left = 157
+right = 160
+lost_share = 0.085802
+holes = 3275
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 2.505500
+left = 158
+right = 159
+lost_share = 0.072199
+holes = 2687
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.065362
+holes = 2402
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.129825
+holes = 285
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 15.250000
+left = 161
+right = 162
+lost_share = 0.147959
+holes = 588
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.081301
+holes = 123
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.165591
+holes = 465
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 12.750000
+left = 164
+right = 171
+lost_share = 0.035377
+holes = 15660
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 10.500000
+left = 165
+right = 168
+lost_share = 0.083879
+holes = 1526
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 16.500000
+left = 166
+right = 167
+lost_share = 0.187050
+holes = 278
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.098160
+holes = 163
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.313043
+holes = 115
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 1.982500
+left = 169
+right = 170
+lost_share = 0.060897
+holes = 1248
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.043878
+holes = 980
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.123134
+holes = 268
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 0.180000
+left = 172
+right = 175
+lost_share = 0.030140
+holes = 14134
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -4.551000
+left = 173
+right = 174
+lost_share = 0.022065
+holes = 8747
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.068493
+holes = 146
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.021277
+holes = 8601
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 17.500000
+left = 176
+right = 177
+lost_share = 0.043252
+holes = 5387
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.052590
+holes = 3784
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.021210
+holes = 1603
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 11.500000
+left = 179
+right = 180
+lost_share = 0.996933
+holes = 326
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.990000
+holes = 100
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 1.000000
+holes = 226
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 5.110000
+left = 182
+right = 257
+lost_share = 0.006584
+holes = 210214
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 25.250000
+left = 183
+right = 256
+lost_share = 0.005461
+holes = 208918
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 2.610000
+left = 184
+right = 207
+lost_share = 0.005143
+holes = 208810
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 51.500000
+left = 185
+right = 206
+lost_share = 0.003470
+holes = 191908
+
+[[nodes]]
+feature = "recent_holes"
+threshold = 3.500000
+left = 186
+right = 199
+lost_share = 0.003358
+holes = 191806
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 7.014000
+left = 187
+right = 194
+lost_share = 0.003272
+holes = 191317
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 48.500000
+left = 188
+right = 191
+lost_share = 0.003128
+holes = 188933
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 2.750000
+left = 189
+right = 190
+lost_share = 0.003080
+holes = 188654
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.001347
+holes = 57925
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.003848
+holes = 130729
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 17.500000
+left = 192
+right = 193
+lost_share = 0.035842
+holes = 279
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.052023
+holes = 173
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.009434
+holes = 106
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 40.500000
+left = 195
+right = 198
+lost_share = 0.014681
+holes = 2384
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 8.500000
+left = 196
+right = 197
+lost_share = 0.011888
+holes = 2187
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.041667
+holes = 144
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.009790
+holes = 2043
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.045685
+holes = 197
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 3.750000
+left = 200
+right = 203
+lost_share = 0.036810
+holes = 489
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -0.414000
+left = 201
+right = 202
+lost_share = 0.003731
+holes = 268
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.010000
+holes = 100
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.000000
+holes = 168
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 13.250000
+left = 204
+right = 205
+lost_share = 0.076923
+holes = 221
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.123810
+holes = 105
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.034483
+holes = 116
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.215686
+holes = 102
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 3.750000
+left = 208
+right = 229
+lost_share = 0.024139
+holes = 16902
+
+[[nodes]]
+feature = "most_grants"
+threshold = 1.500000
+left = 209
+right = 218
+lost_share = 0.008462
+holes = 4727
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 14.500000
+left = 210
+right = 211
+lost_share = 0.023458
+holes = 1151
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.084337
+holes = 166
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 3.610000
+left = 212
+right = 215
+lost_share = 0.013198
+holes = 985
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 20.500000
+left = 213
+right = 214
+lost_share = 0.033210
+holes = 271
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.059322
+holes = 118
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.013072
+holes = 153
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 2.250000
+left = 216
+right = 217
+lost_share = 0.005602
+holes = 714
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.001631
+holes = 613
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.029703
+holes = 101
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 3.610000
+left = 219
+right = 224
+lost_share = 0.003635
+holes = 3576
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -0.793500
+left = 220
+right = 221
+lost_share = 0.001851
+holes = 2701
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.000000
+holes = 1243
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -0.054000
+left = 222
+right = 223
+lost_share = 0.003429
+holes = 1458
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.010823
+holes = 462
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.000000
+holes = 996
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 9.500000
+left = 225
+right = 226
+lost_share = 0.009143
+holes = 875
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.028986
+holes = 138
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 27.500000
+left = 227
+right = 228
+lost_share = 0.005427
+holes = 737
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.001852
+holes = 540
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.015228
+holes = 197
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 15.500000
+left = 230
+right = 243
+lost_share = 0.030226
+holes = 12175
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 3.610000
+left = 231
+right = 238
+lost_share = 0.073005
+holes = 1178
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 12.500000
+left = 232
+right = 235
+lost_share = 0.100962
+holes = 624
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 13.250000
+left = 233
+right = 234
+lost_share = 0.064140
+holes = 343
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.111801
+holes = 161
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.021978
+holes = 182
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 3.110000
+left = 236
+right = 237
+lost_share = 0.145907
+holes = 281
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.086614
+holes = 127
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.194805
+holes = 154
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 11.750000
+left = 239
+right = 240
+lost_share = 0.041516
+holes = 554
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.085271
+holes = 129
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 4.110000
+left = 241
+right = 242
+lost_share = 0.028235
+holes = 425
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.049107
+holes = 224
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.004975
+holes = 201
+
+[[nodes]]
+feature = "most_grants"
+threshold = 1.500000
+left = 244
+right = 249
+lost_share = 0.025643
+holes = 10997
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 23.500000
+left = 245
+right = 248
+lost_share = 0.058680
+holes = 1227
+
+[[nodes]]
+feature = "pending_processes"
+threshold = 1.500000
+left = 246
+right = 247
+lost_share = 0.047016
+holes = 1106
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.063226
+holes = 775
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.009063
+holes = 331
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.165289
+holes = 121
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 47.500000
+left = 250
+right = 253
+lost_share = 0.021494
+holes = 9770
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 6.328000
+left = 251
+right = 252
+lost_share = 0.019788
+holes = 9450
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.018828
+holes = 9348
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.107843
+holes = 102
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 16.250000
+left = 254
+right = 255
+lost_share = 0.071875
+holes = 320
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.133929
+holes = 112
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.038462
+holes = 208
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.620370
+holes = 108
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 16.500000
+left = 258
+right = 263
+lost_share = 0.187500
+holes = 1296
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 6.110000
+left = 259
+right = 262
+lost_share = 0.092269
+holes = 401
+
+[[nodes]]
+feature = "pending_processes"
+threshold = 1.500000
+left = 260
+right = 261
+lost_share = 0.055762
+holes = 269
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.075342
+holes = 146
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.032520
+holes = 123
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.166667
+holes = 132
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 21.250000
+left = 264
+right = 273
+lost_share = 0.230168
+holes = 895
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -3.661000
+left = 265
+right = 266
+lost_share = 0.203647
+holes = 658
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.268750
+holes = 160
+
+[[nodes]]
+feature = "last_mcs"
+threshold = 18.500000
+left = 267
+right = 268
+lost_share = 0.182731
+holes = 498
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.111111
+holes = 153
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -0.451000
+left = 269
+right = 270
+lost_share = 0.214493
+holes = 345
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.125000
+holes = 144
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = 1.478000
+left = 271
+right = 272
+lost_share = 0.278607
+holes = 201
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.287129
+holes = 101
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.270000
+holes = 100
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 35.500000
+left = 274
+right = 275
+lost_share = 0.303797
+holes = 237
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.327731
+holes = 119
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.279661
+holes = 118
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 23.610001
+left = 277
+right = 286
+lost_share = 0.883603
+holes = 988
+
+[[nodes]]
+feature = "silence_before_ms"
+threshold = 11.250000
+left = 278
+right = 281
+lost_share = 0.972820
+holes = 883
+
+[[nodes]]
+feature = "missing_packets"
+threshold = 12.500000
+left = 279
+right = 280
+lost_share = 0.914798
+holes = 223
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.949153
+holes = 118
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.876190
+holes = 105
+
+[[nodes]]
+feature = "oldest_pending_ms"
+threshold = 17.110001
+left = 282
+right = 285
+lost_share = 0.992424
+holes = 660
+
+[[nodes]]
+feature = "quality_offset_db"
+threshold = -3.688000
+left = 283
+right = 284
+lost_share = 0.997963
+holes = 491
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.990099
+holes = 101
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 1.000000
+holes = 390
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.976331
+holes = 169
+
+[[nodes]]
+feature = "leaf"
+threshold = 0.000000
+left = -1
+right = -1
+lost_share = 0.133333
+holes = 105
