@@ -53,8 +53,18 @@ external_tools/
 *.bak
 *.orig
 
-# Raw and intermediate data
-data/raw/
+# Original measurement data
+/data/raw/*
+!/data/raw/README.md
+!/data/raw/campus_qos/
+!/data/raw/ran_pm/
+!/data/raw/vienna/
+/data/raw/campus_qos/*
+/data/raw/ran_pm/*
+/data/raw/vienna/*
+!/data/raw/campus_qos/source_record.json
+!/data/raw/ran_pm/source_record.json
+!/data/raw/vienna/source_record.json
 data/interim/
 
 # External source datasets and simulator traces
@@ -88,6 +98,25 @@ archive/*
 *.synctex.gz
 *.toc
 
-# Local manuscript build folders
-paper/build/
-manuscript/build/
+
+# Numerical outputs generated from local measurements
+/data/processed/
+/data/simulated/
+/audits/
+
+# Local ZIP exports at repository root
+/*.zip
+
+data/
+manuscript/*.aux
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.fdb_latexmk
+manuscript/*.fls
+manuscript/*.log
+manuscript/*.out
+manuscript/*.spl
+manuscript/*.synctex.gz
+
+manuscript/
+*.zip
