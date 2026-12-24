@@ -1,30 +1,30 @@
 cff-version: 1.2.0
-title: "SynNetQoS: A Transparent Simulation-Based Synthetic 4G/5G Dataset Generator for QoS and QoE Modeling"
-message: "If you use this software, synthetic dataset, generated result summaries, figures, tables, or CSV files, please cite the archived release."
+title: "SynNetQoS: Reordering holds in simulated 5G NR receivers and their effect on extended reality traffic"
+message: "Please cite this software if you use it or its results."
 type: software
-
+version: "1.0.0"
+license: "Apache-2.0"
+repository-code: "https://github.com/codingmoose-dev/synnetqos"
+keywords:
+  - 5G New Radio
+  - network simulation
+  - packet reordering
+  - extended reality
+  - HARQ
+  - PDCP
 authors:
-  - family-names: "Mostafa"
-    given-names: "Mohammed"
-    orcid: "https://orcid.org/0009-0009-2690-2057"
-
   - family-names: "Tanim"
     given-names: "Tanvir Alam"
+    email: "22-46534-1@student.aiub.edu"
     orcid: "https://orcid.org/0009-0003-7948-8810"
-
-  - family-names: "Mayad"
-    given-names: "Mst. Asmaul Husna"
-    orcid: "https://orcid.org/0009-0002-4253-5049"
-
-  - family-names: "Zaman"
-    given-names: "Faiza Binte"
-    orcid: "https://orcid.org/0009-0006-6010-3724"
-
+  - family-names: "Mostafa"
+    given-names: "Mohammed"
+    email: "22-47170-1@student.aiub.edu"
+    orcid: "https://orcid.org/0009-0009-2690-2057"
+  - family-names: "Sarowar"
+    given-names: "Sadaf"
+    email: "sadafsarowar@gmail.com"
+    orcid: "https://orcid.org/0009-0008-9696-8134"
   - name: "Mohaimen-Bin-Noor"
+    email: "mohaimen.niloy@aiub.edu"
     orcid: "https://orcid.org/0009-0008-6266-6365"
-
-version: "0.1.0"
-date-released: "2026-05-11"
-repository-code: "https://github.com/codingmoose-dev/synnetqos"
-doi: "10.5281/zenodo.20172326"
-license: "Apache-2.0"

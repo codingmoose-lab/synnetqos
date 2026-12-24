@@ -1,20 +1,23 @@
-SynNetQoS: A Transparent Simulation-Based Synthetic 4G/5G Dataset Generator for QoS and QoE Modeling
-
+SynNetQoS
 Copyright 2026 SynNetQoS authors
 
 This product includes software developed for the SynNetQoS research project.
 
-If you use, modify, redistribute, or build upon this software, synthetic dataset, generated result summaries, figures, tables, or CSV files in academic work, please cite the archived release.
-
-Authors:
-Mohammed Mostafa
+Authors of this version:
 Tanvir Alam Tanim
-Mst. Asmaul Husna Mayad
-Faiza Binte Zaman
+Mohammed Mostafa
+Sadaf Sarowar
 Mohaimen-Bin-Noor
+
+Release v0.1.0 of SynNetQoS, a generator of synthetic 4G and 5G data sets, is archived
+at https://doi.org/10.5281/zenodo.20172326. Its authors are Mohammed Mostafa,
+Tanvir Alam Tanim, Mst. Asmaul Husna Mayad, Faiza Binte Zaman and
+Mohaimen-Bin-Noor.
+
+simulators/ns3_lena/synnetqos-nr-ue-mobility.cc is derived from an example of the
+5G-LENA module, Copyright (c) 2022 Centre Tecnologic de Telecomunicacions de
+Catalunya (CTTC), and is licensed under GPL-2.0-only, as is simulators/ns3_lena/synnetqos-nr-xr-cell.cc. The licence text is in
+simulators/ns3_lena/LICENSE.
 
 Project repository:
 https://github.com/codingmoose-dev/synnetqos
-
-Archived release DOI:
-https://doi.org/10.5281/zenodo.20172326

@@ -1,304 +1,77 @@
 # SynNetQoS
 
-**SynNetQoS: A Transparent Simulation-Based Synthetic 4G/5G Dataset Generator for QoS and QoE Modeling**
+SynNetQoS simulates the downlink of a 5G NR cell once and replays different receive paths over the same decoded transport blocks. It measures how many video frames are late only because the receiver waited for a missing packet. The repository holds the simulator, the experiments and all results of the study *SynNetQoS: Reordering holds in simulated 5G NR receivers and their effect on extended reality traffic*.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20172326.svg)](https://doi.org/10.5281/zenodo.20172326)
+![Packets delivered around one lost transport block with a 100 ms and an 8 ms timer](figures/Figure_1.png)
 
-SynNetQoS is a transparent simulation-based synthetic 4G/5G QoS/QoE data-generation framework with external-alignment checks, leakage-aware machine-learning benchmarks, and a controlled KPI-level 5G-LENA/ns-3 simulator-reference comparison.
+## Main results
 
-The repository is organized around six reproducible workflow stages:
+- With the 100 ms reordering timer of an LTE-type receive path, one lost transport block delays 5.6 further video frames. A user alone in a cell then receives 99% of its frames on time in only 74% (virtual reality, 10 ms budget) or 76% (cloud gaming, 15 ms budget) of the cells.
+- With immediate delivery the same cells support 6.2 virtual reality users or 9.4 cloud gaming users.
+- A closed-form expression gives the loss from the delay budget, the frame interval and the retransmission times. The timers that it selects, 4 to 10 ms, come close to immediate delivery.
+- Releasing packets on HARQ state alone loses more than 1% of the frames through missed grants. A decision tree does no better than the selected timer.
+- In the NR path, packets dropped by the gNB also stop the receiver and cause most of the waiting near capacity.
+- Archived 5G-LENA runs with timers of 100, 70 and 35 ms contain silences of exactly these lengths. 
+- In video cells simulated with 5G-LENA the replay agrees with the module in more than 99% of the frames. A timer of 100 ms leaves 5 to 9 percentage points fewer frames on time than 8 ms. The option for delivery out of order of 5G-LENA v5.1 loses packets and is no substitute for a short timer.
 
-1. Synthetic dataset generation
-2. Internal consistency checks
-3. Monte Carlo stability analysis
-4. External alignment against selected public measurement datasets
-5. Leakage-aware supervised machine-learning benchmarking
-6. Controlled KPI-level 5G-LENA/ns-3 simulator-reference comparison
+## Install
 
-The public dataset uses anonymized deployment areas, anonymized operator profiles, and UE capability profiles. It should not be interpreted as an empirical ranking of real cities, operators, devices, or network deployments.
-
-The external-alignment workflow is a post-generation distributional check against selected public measurement datasets. It is not a calibration procedure and should not be interpreted as proof that SynNetQoS reproduces full real-world deployment distributions.
-
-The simulator-comparison workflow is a controlled KPI-level comparison against selected 5G-LENA/ns-3 traces. It is intended as simulator-reference evidence for selected aggregate trends, not as packet-level equivalence, validation, or calibration.
-
-## Citation
-
-If you use this software, synthetic dataset, generated result summaries, figures, tables, or CSV files, please cite the archived Zenodo release:
-
-Mohammed Mostafa, Tanvir Alam Tanim, Mst. Asmaul Husna Mayad, Faiza Binte Zaman, & Mohaimen-Bin-Noor. (2026). *SynNetQoS: A Transparent Simulation-Based Synthetic 4G/5G Dataset Generator for QoS and QoE Modeling* (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.20172326
-
-A manuscript preprint describing SynNetQoS is available at SSRN and may be cited as:
-
-Mostafa, Mohammed and Tanim, Tanvir Alam and Mayad, Mst. Asmaul Husna and Binte Zaman, Faiza and Noor, Mohaimen-Bin, SynNetQoS: A Transparent Simulation-Based Synthetic 4G/5G Dataset Generator for QoS and QoE Modeling. Available at SSRN: https://ssrn.com/abstract=6880457 or http://dx.doi.org/10.2139/ssrn.6880457
-
-## Quick setup
+The study needs Python 3.11 or newer and a C++20 compiler. On macOS the compiler comes with `xcode-select --install`.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate      # macOS/Linux
-# .venv\Scripts\activate       # Windows PowerShell
-
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-pip install -e .
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pytest
 ```
 
-## Main workflow commands
-
-Run from the repository root:
+## Run
 
 ```bash
-python scripts/01_generate_dataset.py
-python scripts/02_internal_consistency_checks.py
-python scripts/03_monte_carlo_stability.py
-python scripts/04_external_alignment.py
-python scripts/05_ml_benchmark.py
-python scripts/06_simulator_comparison.py
-pytest
+python run_study.py --cells 6       # short run with few cells, kept apart under build/short_run/
+python run_study.py                 # all 4,340 cells, tables and figures
+python run_study.py --from-tables   # tables and figures from the stored cells
+python scripts/08_check_results.py  # compute the stored results again and compare
 ```
 
-## Repository layout
-```
-synnetqos
-├─ CITATION.cff
-├─ LICENSE
-├─ LICENSE-DATA
-├─ NOTICE
-├─ README.md
-├─ config
-│  ├─ generator_reference.yaml
-│  └─ paths.example.yaml
-├─ data
-│  ├─ README.md
-│  ├─ external
-│  │  ├─ campus_qos
-│  │  │  ├─ ntnu_tput_all_Throughput.csv
-│  │  │  └─ wue_tput_all_Throughput.csv
-│  │  ├─ ns3_lena
-│  │  │  ├─ processed
-│  │  │  │  ├─ ns3_lena_kpis_normalized.csv
-│  │  │  │  ├─ simulator_comparison_combined_schema.csv
-│  │  │  │  └─ synnetqos_simulator_comparable_subset.csv
-│  │  │  └─ raw
-│  │  │     ├─ cttc_nr_demo_*_load_seed_*.console.txt
-│  │  │     ├─ cttc_nr_demo_*_load_seed_*.txt
-│  │  │     ├─ cttc_nr_demo_print_help.txt
-│  │  │     └─ ns3_lena_run_manifest.csv
-│  │  └─ vienna
-│  │     ├─ phone
-│  │     │  ├─ phone_data_5g.parquet
-│  │     │  └─ phone_data_lte.parquet
-│  │     └─ scanner
-│  │        ├─ scanner_data_5g.parquet
-│  │        └─ scanner_data_lte.parquet
-│  └─ synthetic
-│     └─ synnetqos-dataset.csv
-├─ figures
-│  ├─ README.md
-│  ├─ external_alignment
-│  │  ├─ external_download_ecdf_syn_vs_campus_controlled.pdf
-│  │  ├─ external_download_ecdf_vienna_phone_matched.pdf
-│  │  ├─ external_jitter_ecdf_syn_vs_campus_controlled.pdf
-│  │  └─ external_rsrp_ecdf_vienna_phone_matched.pdf
-│  ├─ ml_benchmark
-│  │  └─ ml_task_result_bars.pdf
-│  ├─ simulator_comparison
-│  │  └─ simulator_throughput_comparison.pdf
-│  └─ supplementary
-│     ├─ correlation_heatmap.pdf
-│     ├─ dataset_coverage_heatmap.pdf
-│     ├─ external_rsrp_to_throughput_trend.pdf
-│     ├─ internal_check_mobility_vs_handovers.pdf
-│     ├─ internal_check_obstruction_vs_signal.pdf
-│     ├─ latency_vonr_boxplot.pdf
-│     ├─ ml_future_drop_precision_recall_curves.pdf
-│     ├─ ml_streaming_qoe_precision_recall_curves.pdf
-│     ├─ monte_carlo_stability.pdf
-│     └─ simulator_delay_jitter_comparison.pdf
-├─ pyproject.toml
-├─ requirements.txt
-├─ results
-│  ├─ README.md
-│  ├─ external_alignment
-│  │  ├─ controlled_5g_subset_audit.csv
-│  │  ├─ external_alignment_campus_controlled_5g_summary.csv
-│  │  ├─ external_alignment_diagnostic_summary.csv
-│  │  ├─ external_alignment_interpretation_flags.csv
-│  │  ├─ external_alignment_summary.csv
-│  │  ├─ external_alignment_vienna_phone_summary.csv
-│  │  ├─ external_feature_mapping.csv
-│  │  └─ supplementary
-│  │     ├─ external_alignment_vienna_positive_downlink_summary.csv
-│  │     ├─ external_rsrp_to_throughput_trend.csv
-│  │     ├─ external_spearman_rsrp_throughput.csv
-│  │     └─ vienna_scanner_rsrp_summary.csv
-│  ├─ generator
-│  │  ├─ dataset_integrity_summary.csv
-│  │  ├─ dataset_schema.csv
-│  │  ├─ drop_event_summary.csv
-│  │  ├─ generator_config.json
-│  │  ├─ monte_carlo_run_metrics.csv
-│  │  ├─ monte_carlo_stability_summary.csv
-│  │  ├─ numerical_range_summary.csv
-│  │  ├─ outlier_report.csv
-│  │  ├─ propagation_model_audit.csv
-│  │  └─ vonr_latency_consistency.csv
-│  ├─ ml_benchmark
-│  │  ├─ ml_benchmark_run_metrics.csv
-│  │  ├─ ml_benchmark_summary.csv
-│  │  ├─ ml_confusion_summary.csv
-│  │  ├─ ml_feature_importance.csv
-│  │  ├─ ml_feature_sets.csv
-│  │  ├─ ml_leakage_audit.csv
-│  │  ├─ ml_reproducibility_metadata.json
-│  │  ├─ ml_split_summary.csv
-│  │  ├─ ml_target_prevalence.csv
-│  │  └─ ml_task_definitions.csv
-│  └─ simulator_comparison
-│     ├─ simulator_comparison_interpretation_flags.csv
-│     ├─ simulator_comparison_verdict.csv
-│     ├─ simulator_feature_mapping.csv
-│     ├─ simulator_kpi_comparison.csv
-│     ├─ simulator_kpi_summary.csv
-│     ├─ simulator_kpi_trend_summary.csv
-│     ├─ simulator_packet_loss_summary.csv
-│     ├─ simulator_trace_manifest.json
-│     └─ simulator_trace_quality_flags.csv
-├─ scripts
-│  ├─ 01_generate_dataset.py
-│  ├─ 02_internal_consistency_checks.py
-│  ├─ 03_monte_carlo_stability.py
-│  ├─ 04_external_alignment.py
-│  ├─ 05_ml_benchmark.py
-│  └─ 06_simulator_comparison.py
-├─ simulators
-│  └─ ns3_lena
-│     └─ run_cttc_nr_demo_grid.sh
-├─ src
-│  └─ synnetqos
-│     ├─ __init__.py
-│     ├─ audits.py
-│     ├─ config.py
-│     ├─ generator.py
-│     ├─ io.py
-│     ├─ ml.py
-│     ├─ plotting.py
-│     ├─ profiles.py
-│     ├─ simulator_comparison.py
-│     └─ validation.py
-└─ tests
-   ├─ test_generator_kpi_scaling.py
-   ├─ test_integrity.py
-   └─ test_simulator_comparison.py
+The full run takes about 20 minutes on two processor cores. `--jobs` sets the number of parallel simulations. A repeated run gives the same results, since every cell has a fixed seed.
 
-```
+## Layout
 
-## Data policy
+| Path | Content |
+|---|---|
+| `simulators/nr_downlink/` | simulator and receive paths in C++, described in [docs/simulator.md](docs/simulator.md) |
+| `simulators/ns3_lena/` | scenario and scripts of the 5G-LENA runs, with their own [README](simulators/ns3_lena/README.md) |
+| `config/downlink_cells.toml` | settings of all cells, receive paths and experiments |
+| `config/release_tree.toml` | fitted decision tree |
+| `src/synnetqos/` | closed form, comparisons, decision tree, tables and figures in Python |
+| `scripts/` | the steps of the study in order |
+| `sql/` | queries on the simulation tables |
+| `results/nr_downlink/` | simulation output as Parquet tables, described in [docs/results_tables.md](docs/results_tables.md) |
+| `results/analysis/` | tables that compare the receive paths |
+| `results/ns3_lena/` | tables read from the 5G-LENA runs |
+| `figures/` | figures as PDF and PNG |
+| `tests/` | tests, among them a second implementation of the receive paths |
 
-The generated SynNetQoS dataset is stored under `data/synthetic/`.
+[docs/hold_model.md](docs/hold_model.md) works out the equations of the closed form step by step.
 
-External measurement datasets and raw simulator traces are treated as local input data. They may be placed under `data/external/` when running the external-alignment and simulator-comparison workflows, but they are not required to be tracked in Git. The reproducible summaries, figures, and comparison outputs are written under `results/` and `figures/`.
+## Steps of the study
 
-Typical local external-input structure:
+| Script | Result |
+|---|---|
+| `01_fit_release_tree.py` | training cells and the decision tree |
+| `02_simulate_cells.py` | cells of all other experiments |
+| `03_record_timeline.py` | packets around one lost block, shown in Figure 1 |
+| `04_compare_receivers.py` | comparison of the receive paths, shown in Figures 3 to 6 |
+| `05_compare_lena_runs.py` | comparison with the 5G-LENA runs, shown in Figure 7 |
+| `06_write_tables.py` | LaTeX tables, only if the folder of the article source is there |
+| `07_draw_figures.py` | all figures except Figure 2, which is a drawing |
+| `08_check_results.py` | comparison of the stored results with a new calculation |
 
-```text
-data/external
-├─ campus_qos
-├─ ns3_lena
-│  ├─ processed
-│  └─ raw
-└─ vienna
-   ├─ phone
-   └─ scanner
-```
+## Earlier release
 
-## Workflow outputs
+Release v0.1.0 was a generator of synthetic 4G and 5G data sets and is archived at <https://doi.org/10.5281/zenodo.20172326>. The name now stands for the simulator in this repository.
 
-### Dataset generation and internal checks
+## Licence and citation
 
-The generator creates the synthetic dataset and records reproducibility metadata, including the generator configuration and dataset SHA-256 hash. Internal checks summarize dataset integrity, numerical ranges, outlier diagnostics, propagation-model audit values, drop-event behavior, and VoNR latency consistency.
-
-Main outputs are written to:
-
-```text
-data/synthetic/
-results/generator/
-figures/supplementary/
-```
-
-### External alignment
-
-The external-alignment workflow compares selected SynNetQoS variables with Vienna phone measurements and Campus QoS throughput data. The main variables are RSRP, download throughput, and controlled 5G jitter where comparable external references are available.
-
-Main outputs are written to:
-
-```text
-results/external_alignment/
-figures/external_alignment/
-```
-
-Supplementary external diagnostics are written to:
-
-```text
-results/external_alignment/supplementary/
-figures/supplementary/
-```
-
-These outputs should be interpreted as selected distributional sanity checks, not as full real-world calibration.
-
-### Machine-learning benchmark
-
-The machine-learning benchmark evaluates structured learnability under leakage-aware synthetic benchmark settings. The benchmark uses session-wise grouped splitting, validation-set threshold selection, and repeated random seeds. The benchmark repeats the split-and-train procedure across three fixed seeds, records per-run metrics, and writes split summaries to support reproducibility.
-
-Main outputs are written to:
-
-```text
-results/ml_benchmark/
-figures/ml_benchmark/
-```
-
-Supplementary precision-recall curves are written to:
-
-```text
-figures/supplementary/
-```
-
-The benchmark should be interpreted as evidence of learnability under controlled synthetic-data conditions. It is not evidence of real-world deployment performance.
-
-### Simulator comparison
-
-The simulator-comparison workflow compares selected aggregate KPIs from SynNetQoS against controlled 5G-LENA/ns-3 traces generated with the `cttc-nr-demo` setup across low, medium, and high offered-load settings. The simulator trace manifest is expected to contain 60 simulator runs: 20 seeds for each of the low, medium, and high offered-load settings.
-
-Main outputs are written to:
-
-```text
-results/simulator_comparison/
-figures/simulator_comparison/
-figures/supplementary/
-```
-
-The throughput comparison is the main simulator-reference figure. Delay and jitter are retained as diagnostic outputs because their measurement semantics differ between a session-level synthetic generator and packet-level simulator traces. Packet loss is reported only as a simulator-side diagnostic unless a comparable SynNetQoS packet-loss field is introduced in a future workflow.
-
-## Interpretation boundaries
-
-SynNetQoS is designed for transparent synthetic-data generation, auditability, external-alignment checking, and leakage-aware benchmarking. The current repository supports these claims:
-
-- the dataset is generated from a fixed, inspectable configuration;
-- generated variables can be audited through reproducibility and integrity checks;
-- selected radio and QoS/QoE variables can be compared against external references;
-- leakage-aware ML benchmarks can be run with session-wise grouped splits;
-- selected aggregate simulator KPIs can be compared against 5G-LENA/ns-3 traces as a controlled reference check.
-
-The current repository does not claim:
-
-- field calibration against operational network deployments;
-- exact reproduction of real-world measurement distributions;
-- packet-level equivalence with 5G-LENA/ns-3;
-- real-world predictive deployment performance;
-- empirical ranking of real cities, operators, devices, or network deployments.
-
-## License
-
-The source code in this repository is licensed under the Apache License 2.0.
-
-The synthetic dataset and research outputs, including generated result summaries, figures, tables, and CSV files, are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), unless otherwise stated.
+The code is under the Apache License 2.0, the results and figures under CC BY 4.0 (`LICENSE-DATA`) and the 5G-LENA scenario under GPL-2.0-only. `CITATION.cff` has the citation, `AUTHORS.md` the authors.
