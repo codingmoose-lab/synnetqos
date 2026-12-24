@@ -1,0 +1,5 @@
+few_losses,timer_ms,holes,late_frames,calculated_late_frames,people
+False,8,3925,552,552,52
+False,100,3925,8580,15319,52
+True,8,167,25,25,32
+True,100,167,716,841,32

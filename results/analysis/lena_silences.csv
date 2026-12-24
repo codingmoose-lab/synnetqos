@@ -1,0 +1,4 @@
+timer_ms,receivers,silences_counted,silences_calculated,correlation,holds_per_second_calculated,hold_share_calculated
+100,128,513,513,1,2.3200786,0.23200786
+70,128,439,520.37894,0.96517705,2.741957,0.19193699
+35,128,342,454.42494,0.88003971,3.3938186,0.11878365

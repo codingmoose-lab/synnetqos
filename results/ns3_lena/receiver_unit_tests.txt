@@ -1,0 +1,15 @@
+PASS nr-test-rlc-um-rx 0.004 s
+  PASS Test RLC UM RX: Check packets not reassembled when window advances 0.000 s
+  PASS Test RLC UM RX: stranded partial SDU discarded on t-Reordering expiry 0.000 s
+  PASS Test RLC UM TX: PDCP-discarded SDU is not enqueued in the Tx buffer 0.000 s
+  PASS Test RLC UM RX: ReassembleSnInterval safely skips missing SNs 0.000 s
+  PASS Test RLC UM RX: reassembly state machine transition matrix 0.000 s
+  PASS Test RLC UM RX: stale PDU aliasing the expected SN after handover 0.000 s
+  PASS Test RLC UM TX: SDU overflowing MaxTxBufferSize is dropped 0.000 s
+  PASS Test RLC UM TX: PDCP discard falls back to the packet delay budget 0.000 s
+  PASS Test RLC UM TX: tiny and empty-buffer Tx opportunities produce no PDU 0.000 s
+  PASS Test RLC UM TX: SDU larger than 2047 bytes ends the data field 0.000 s
+  PASS Test RLC UM RX: t-Reordering start, stop and expiry delivery 0.000 s
+  PASS Test RLC UM RX: out-of-order delivery bypasses reordering 0.000 s
+  PASS Test RLC UM RX: severely delayed PDU must not rewind the window 0.000 s
+  PASS Test RLC UM: transmitted data is received byte-exact under segmentation, reordering, loss and duplication 0.000 s

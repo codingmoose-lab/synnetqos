@@ -1,0 +1,3 @@
+service,holes,lost,area_under_roc,average_precision,log_loss,released_with_8_ms,released_and_lost_with_8_ms,released_with_100_ms,released_and_lost_with_100_ms
+gaming,61797,804,0.88769621,0.43916726,0.048338594,341,272,1584,397
+vr,62414,1541,0.92799765,0.62767056,0.058715931,642,575,2178,1025
