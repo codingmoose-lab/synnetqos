@@ -63,7 +63,7 @@ The article has 47 references. The other 36 are standards, simulator documentati
 
 | Paper | What it covers | What was read |
 |---|---|---|
-| Tavassoli et al. 2026, doi 10.1109/MobiWac71698.2026.11833492 | measurement of packets dropped after PDCP numbering, with OpenAirInterface and commercial devices | abstract |
+| Tavassoli et al. 2026, doi 10.1109/MobiWac71698.2026.11833492 | measurement of packets dropped after PDCP numbering, with OpenAirInterface and commercial devices | full text |
 | Kim and Kim 2021, doi 10.7840/kics.2021.46.11.1796 | PDCP reordering time for throughput in dual connectivity | abstract |
 | Sunkada Gopinath et al. 2024, doi 10.1109/WCNC57260.2024.10570592 | separate handling of TCP flows in PDCP reordering | abstract |
 | Zugno et al. 2020, arXiv 2005.10148 | RLC reordering timer in ns-3 for links between vehicles without HARQ | full text |
