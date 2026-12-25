@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "synnetqos"
 version = "1.0.0"
-description = "Reordering holds in simulated 5G NR receivers and their effect on extended reality traffic"
+description = "Cost of packet reordering timers for extended reality traffic in 5G NR simulation"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "Apache-2.0"
@@ -30,7 +30,7 @@ dependencies = [
 test = ["pytest>=8"]
 
 [project.urls]
-Repository = "https://github.com/codingmoose-dev/synnetqos"
+Repository = "https://github.com/codingmoose-lab/synnetqos"
 
 [tool.setuptools.packages.find]
 where = ["src"]

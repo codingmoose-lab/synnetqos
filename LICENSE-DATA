@@ -12,8 +12,8 @@ research and commercial use, provided that appropriate credit is given.
 Suggested attribution:
 
 Tanvir Alam Tanim, Mohammed Mostafa, Sadaf Sarowar and Mohaimen-Bin-Noor (2026).
-SynNetQoS: Reordering holds in simulated 5G NR receivers and their effect on
-extended reality traffic. https://github.com/codingmoose-dev/synnetqos
+SynNetQoS: The cost of packet reordering timers for extended reality traffic in
+5G NR simulation. https://github.com/codingmoose-lab/synnetqos
 
 License text:
 https://creativecommons.org/licenses/by/4.0/

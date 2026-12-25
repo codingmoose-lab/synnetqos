@@ -1,6 +1,6 @@
 # SynNetQoS
 
-SynNetQoS simulates the downlink of a 5G NR cell once and replays different receive paths over the same decoded transport blocks. It measures how many video frames are late only because the receiver waited for a missing packet. The repository holds the simulator, the experiments and all results of the study *SynNetQoS: Reordering holds in simulated 5G NR receivers and their effect on extended reality traffic*.
+SynNetQoS simulates the downlink of a 5G NR cell once and replays different receive paths over the same decoded transport blocks. It measures how many video frames are late only because the receiver waited for a missing packet. The repository holds the simulator, the experiments and all results of the study *SynNetQoS: The cost of packet reordering timers for extended reality traffic in 5G NR simulation*.
 
 ![Packets delivered around one lost transport block with a 100 ms and an 8 ms timer](figures/Figure_1.png)
 
@@ -11,7 +11,7 @@ SynNetQoS simulates the downlink of a 5G NR cell once and replays different rece
 - A closed-form expression gives the loss from the delay budget, the frame interval and the retransmission times. The timers that it selects, 4 to 10 ms, come close to immediate delivery.
 - Releasing packets on HARQ state alone loses more than 1% of the frames through missed grants. A decision tree does no better than the selected timer.
 - In the NR path, packets dropped by the gNB also stop the receiver and cause most of the waiting near capacity.
-- Archived 5G-LENA runs with timers of 100, 70 and 35 ms contain silences of exactly these lengths. 
+- Archived 5G-LENA runs with timers of 100, 70 and 35 ms contain silences of exactly these lengths.
 - In video cells simulated with 5G-LENA the replay agrees with the module in more than 99% of the frames. A timer of 100 ms leaves 5 to 9 percentage points fewer frames on time than 8 ms. The option for delivery out of order of 5G-LENA v5.1 loses packets and is no substitute for a short timer.
 
 ## Install
@@ -51,6 +51,7 @@ The full run takes about 20 minutes on two processor cores. `--jobs` sets the nu
 | `results/analysis/` | tables that compare the receive paths |
 | `results/ns3_lena/` | tables read from the 5G-LENA runs |
 | `figures/` | figures as PDF and PNG |
+| `literature/` | search strings, selection criteria and records of the literature search |
 | `tests/` | tests, among them a second implementation of the receive paths |
 
 [docs/hold_model.md](docs/hold_model.md) works out the equations of the closed form step by step.

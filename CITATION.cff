@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "SynNetQoS: Reordering holds in simulated 5G NR receivers and their effect on extended reality traffic"
+title: "SynNetQoS: The cost of packet reordering timers for extended reality traffic in 5G NR simulation"
 message: "Please cite this software if you use it or its results."
 type: software
 version: "1.0.0"
 license: "Apache-2.0"
-repository-code: "https://github.com/codingmoose-dev/synnetqos"
+repository-code: "https://github.com/codingmoose-lab/synnetqos"
 keywords:
   - 5G New Radio
   - network simulation
