@@ -1,0 +1,483 @@
+searches,identifier,year,first_author,title,decision,reason_or_reference
+C4,10.1109/mnet.003.2300062,2023,Gapeyenko,Standardization of Extended Reality (XR) over 5G and 5G-Advanced 3GPP New Radio,cited,Gapeyenko2023Standard
+A5;C4,arXiv:2412.00741,2024,Margarita Gapeyenko,Overview of NR Enhancements for Extended Reality (XR) in 3GPP 5G-Advanced,cited,Gapeyenko2024Overview
+C1,10.1109/wcnc57260.2024.10570592,2024,Sunkada Gopinath,Improving TCP Performance via Enhanced PDCP Reordering in 5G and Beyond Networks,cited,Gopinath2024Tcp
+C6,10.7840/kics.2021.46.11.1796,2021,Kim,A Study of PDCP Reorder Time in Dual Connectivity in Multiple Wireless Heterogeneous Base Stations,cited,Kim2021Reorder
+A1;C5,arXiv:2205.03278,2022,Katerina Koutlia,Calibration of the 5G-LENA System Level Simulator in 3GPP reference scenarios,cited,Koutlia2022Calibration
+C4,10.1016/j.simpat.2023.102745,2023,Koutlia,System analysis of QoS schedulers for XR traffic in 5G NR,cited,Koutlia2023Scheduler
+C4;C5,10.1016/j.simpat.2019.101933,2019,Patriciello,An E2E simulator for 5G NR networks,cited,Patriciello2019Simulator
+A2;A3,arXiv:2308.09809,2023,Chandan Kumar Sheemar,Adaptive Timers and Buffer Optimization for Layer-2 Protocols in 5G Non-Terrestrial Networks,cited,Sheemar2023Timers
+C1;C2;C5,10.1109/mobiwac71698.2026.11833492,2026,Tavassoli,Performance Impact of RLC Discards and PDCP Reordering in 5G: A Measurement Study,cited,Tavassoli2026Measurement
+C3,10.1109/tmc.2006.168,2006,Li-Chun Wang,Gap Processing Time Analysis of Stall Avoidance Schemes for High-Speed Downlink Packet Access with Parallel HARQ Mechanisms,cited,Wang2006Gap
+C3,10.1109/tvt.2005.863355,2006,Wang,On the Performance of an Indicator-Based Stall Avoidance Mechanism for High-Speed Downlink Packet Access Systems,cited,Wang2006Indicator
+A5,arXiv:1905.04599,2019,Cristina Perfecto,Mobile XR over 5G: A way forward with mmWaves and Edge,relevant,XR traffic over NR
+C4,10.1109/globecom46510.2021.9685604,2021,Chen,Frame-Level Integrated Transmission for Extended Reality over 5G and Beyond,relevant,XR traffic over NR
+C4,10.1109/pimrc50174.2021.9569585,2021,Sundararajan,Performance Evaluation of Extended Reality Applications in 5G NR System,relevant,XR traffic over NR
+C4,10.1109/pimrc50174.2021.9569722,2021,Kim,UE Power Saving Techniques for Extended Reality (XR) Services in 5G NR Systems,relevant,XR traffic over NR
+C4,10.1109/vtc2022-spring54318.2022.9860663,2022,Paris,Adaptive Discontinuous Reception in 5G Advanced for Extended Reality Applications,relevant,XR traffic over NR
+A5,arXiv:2208.11950,2022,Pouria Paymard,Enhanced Link Adaptation for Extended Reality Code Block Group based HARQ Transmission,relevant,XR traffic over NR
+A5,arXiv:2210.14578,2022,Pouria Paymard,Extended Reality over 3GPP 5G-Advanced New Radio: Link Adaptation Enhancements,relevant,XR traffic over NR
+A5,arXiv:2208.08277,2022,Maxim Susloparov,Providing High Capacity for AR/VR traffic in 5G Systems with Multi-Connectivity,relevant,XR traffic over NR
+A5,arXiv:2307.08987,2023,Moyukh Laha,AI-assisted Improved Service Provisioning for Low-latency XR over 5G NR,relevant,XR traffic over NR
+A5,arXiv:2306.04012,2023,Ali A. Esswie,Evolution of 3GPP Standards Towards True Extended Reality (XR) Support in 6G Networks,relevant,XR traffic over NR
+C4,10.1109/access.2023.3323815,2023,Paymard,Optimizing Mixed Capacity of Extended Reality and Mobile Broadband Services in 5G-Advanced Networks,relevant,XR traffic over NR
+A5,arXiv:2311.08969,2023,Pouria Paymard,PDU-set Scheduling Algorithm for XR Traffic in Multi-Service 5G-Advanced Networks,relevant,XR traffic over NR
+A5,arXiv:2301.08489,2023,Pouria Paymard,Performance of Joint XR and Best Effort eMBB Traffic in 5G-Advanced Networks,relevant,XR traffic over NR
+A5,arXiv:2310.03908,2023,Dun Yuan,Realizing XR Applications Using 5G-Based 3D Holographic Communication and Mobile Edge Computing,relevant,XR traffic over NR
+C4,10.1109/iccworkshops59551.2024.10615578,2024,Ropitault,A Simulation Study of mmWave 5G-Enabled Medical Extended Reality (MXR),relevant,XR traffic over NR
+A5,arXiv:2402.04454,2024,Haoran Wan,Evolving Mobile Cloud Gaming with 5G Standalone Network Telemetry,relevant,XR traffic over NR
+A5,arXiv:2404.09905,2024,Guangjin Pan,Quality of Experience Oriented Cross-layer Optimization for Real-time XR Video Transmission,relevant,XR traffic over NR
+A5,arXiv:2402.01180,2024,Guangjin Pan,Real-time Extended Reality Video Transmission Optimization Based on Frame-priority Scheduling,relevant,XR traffic over NR
+A5,arXiv:2505.22123,2025,Inhar Yeregui,Leveraging 5G Physical Layer Monitoring for Adaptive Remote Rendering in XR Applications,relevant,XR traffic over NR
+A5,arXiv:2512.12368,2025,Muhammad Ahsen,XR Capacity Enhancement through Multi-Connected XR Tethering Groups,relevant,XR traffic over NR
+C5,10.1109/ict70370.2026.11594658,2026,Gkagkas,Extending the NS-3 Simulator for Supporting O-RAN-Based VR Traffic Adaptation in 5G NR and Beyond (6G),relevant,XR traffic over NR
+C3,10.1109/wirles.2005.1549388,,Li-Chun Wang,Gap-Processing Time Analysis of Stall Avoidance Mechanisms for High Speed Downlink Packet Access with Parallel HARQ Schemes,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C3,10.1109/vetecf.2005.1558109,,Li-Chun Wang,Gap-processing time analysis of an indicator-based stall avoidance mechanism for high speed downlink packet access,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C3,10.1109/pimrc.2003.1259155,,Li-Chun Wang,Performance comparison of stall avoidance mechanisms for high speed downlink packet access in the WCDMA system,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C1,10.1109/honet.2011.6149800,2011,Toseef,LTE system performance optimization by discard timer based PDCP buffer management,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C6,10.1109/wd.2011.6098217,2011,Toseef,Performance comparison of PDCP buffer management schemes in LTE system,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C2,10.1109/glocomw.2013.6855702,2013,Zheng,A red-based discard strategy for unacknowledged mode RLC in LTE,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C2,10.1109/imsna.2013.6743439,2013,Huahua,Research and realization of RLC layer unacknowledged mode in LTE system,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C6,10.1109/icc.2015.7249267,2015,Szilagyi,Efficient LTE PDCP buffer management,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C2,10.1109/vtcfall.2015.7391119,2015,,RLC SDU Loss and Arrival Delay in Multi-SIM UEs,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C1,10.1109/vtcspring.2017.8108594,2017,Kilinc,5G Multi-RAT Integration Evaluations Using a Common PDCP Layer,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C7,10.1007/s13319-018-0179-6,2018,Laghari,Measuring Effect of Packet Reordering on Quality of Experience (QoE) in Video Streaming,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C1;C2;C5,10.1109/conecct50063.2020.9198680,2020,Pandey,Efficient Reordering-Reassembly PDCP and RLC Window Management Algorithm in 5G and Beyond,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+A4,arXiv:2112.14328,2021,David Hasselquist,QUIC Throughput and Fairness over Dual Connectivity,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C1;C5;C6,10.32604/cmc.2022.024824,2022,Lee,HARQ Optimization for PDCP Duplication-Based 5G URLLC Dual Connectivity,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+A1,arXiv:2607.06169,2026,Sangwon Seo,Delay Violation Probability Modeling for 5G Systems with HARQ Operation,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C5,10.1145/3801359.3801408,2026,Su,Formal Analysis of the 5G NR RLC AM Protocol Using Probabilistic Model Checking,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C4,10.1109/cits70307.2026.11637241,2026,Stafidas,Radio Access Protocols Enhancement for Beyond 5G Extended Reality Services,relevant,"reordering, discard or delay in RLC, PDCP or HARQ"
+C3,10.1109/vetecf.2002.1040635,,Abedi,A radio aware random iterative scheduling technique for high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/icnp.1996.564893,,Hasegewa,A video retrieval protocol with video data prefetch and packet retransmission considering play-out deadline,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/vetecs.2003.1208895,,Rossi,An accurate heuristic approach for UMTS RLC delay statistics evaluation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/ngi.2005.1431698,,Dramitinos,Auction-based resource allocation in umts high speed downlink packet access (HSDPA),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/glocom.2003.1258201,,Seeger,Combined beamforming and scheduling for high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/pimrc.2002.1045271,,Ofuji,Comparison of packet scheduling algorithms focusing on user throughput in high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vetecf.2004.1400096,,Garg,DS-CDMA with frequency-domain equalization for high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/pimrc.2004.1368388,,Falconio,Design and performance evaluation of packet scheduler algorithms for video traffic in the high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vtc.2002.1002789,,Wha Sook Jeon,Design of packet transmission scheduler for high speed downlink packet access systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vetecs.2005.1543654,,Binder,Downlink scheduling with adaptive antennas in multicell SDMA packet access networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/glocom.1999.829983,,Sivaraman,End-to-end statistical delay guarantees using earliest deadline first (EDF) packet scheduling,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/glocom.2002.1188175,,Lozano,Enhancing UMTS high-speed downlink packet access with dual-antenna terminals,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/glocom.2004.1379087,,Samardzija,Experimental validation of MIMO multiuser detection for umts high-speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/sips.2001.957361,,Mogensen,High speed downlink packet access (HSDPA)-the path towards 3.5G,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/wpmc.2002.1088367,,Abedi,Hybrid genetic packet scheduling and radio resource management for high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/icme.2005.1521676,,Backhouse,Network-Adaptive Frame-Expansion-Based Packet Video Coding for Erasure Channels,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/glocom.2004.1379126,,Farrokh,Opportunistic scheduling for streaming users in high-speed downlink packet access (HSDPA),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/icc.2003.1204026,,Pearce,Optimising the downlink capacity of broadband fixed wireless access systems for packet-based communications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/glocom.2002.1188179,,Phone Lin,Overflow control for UMTS high-speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/icecs.1996.584479,,Dagiuklas,Packet video transmission in an ATM network using forced frame refreshment,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vetecf.2002.1040389,,Kolding,Performance aspects of WCDMA systems with high speed downlink packet access (HSDPA),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/wcnc.2005.1424496,,Ismail,Performance evaluation of WCDMA high speed downlink packet access/frequency division duplex mode,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vetecf.2004.1404686,,Love,Performance of 3GPP high speed downlink packet access (HSDPA),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/icics.2005.1689187,,Tuomaala,Performance of Spatial Multiplexing in High Speed Downlink Packet Access System,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/iscas.1993.693102,,Gao,Propagation delay in RLC interconnection networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/mmsp.2004.1436608,,Kalman,Rate-distortion optimized video streaming using conditional packet delay distributions,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/61.252610,1993,Onunga,A simple packet retransmission strategy for throughput and delay enhancement on power line communication channels,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1016/0140-3664(94)90123-6,1994,Andreatos,Receiver synchronization of a packet video communication system,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/49.622918,1997,Massey,A packet delay analysis for cellular digital packet data,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1016/s1031-170x(97)80012-8,1997,Wong,Issues ACM professional development credit points [PDCP],excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1049/cp:20010073,2001,Moulsley,Throughput of high speed downlink packet access for UMTS,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1049/cp:20020380,2002,Jinsock Lee,Adaptive modulation switching level control in high speed downlink packet access transmission,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1049/cp:20020376,2002,Peng,On signalling issues for the high speed downlink packet access in UMTS,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1049/cp:20020409,2002,Moulsley,Performance of UMTS high speed downlink packet access for data streaming applications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/tcsvt.2002.800326,2002,Aramvith,Wireless video transport using conditional retransmission and low-delay interleaving,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vetecf.2003.1285034,2003,Maru,A turbo decoder for high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vetecf.2003.1285290,2003,Haitao Zheng,HARQ aware scheduler in downlink packet data systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1016/s0166-5316(03)00139-1,2003,Laoutaris,Optimization of a packet video receiver under different levels of delay jitter: an analytical approach,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/twc.2004.834698,2004,Jeon,Packet Scheduler for Mobile Internet Services Using High Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/icip.2005.1529718,2005,Backhouse,Error-resilient packet video coding using harmonic frame-expansions and temporal prediction,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1049/cp:20050253,2005,Baker,Evolution of high-speed downlink packet access in WCDMA by improved ARQ signalling,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1049/ic:20050390,2005,Mehlfuehrer,Free-space experiments with MIMO UMTS high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/glocom.2005.1578438,2005,Shupeng Li,TCP-Jersey over high speed downlink packet access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vtcf.2006.243,2006,Jeon,Channel Adaptive CQI Reporting Schemes for UMTS High-Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1016/j.comcom.2006.01.002,2006,Liu,Cross-layer conditional retransmission for layered video streaming over cellular networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vtcf.2006.526,2006,Jo,Enhanced Packet Scheduling Algorithm Providing QoS in High Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.2514/6.2006-5456,2006,Azizan,Link Level Performance Analysis of Satellite High Speed Downlink Packet Access (S-HSDPA),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/glocom.2006.327,2006,Al-Manthari,NXG02-5: Optimal Utility-based Scheduling Scheme for High Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1145/1378191.1378212,2006,Begen,Redundancy-controllable adaptive retransmission timeout estimation for packet video,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/milcom.2006.302091,2006,Ling,SIR Prediction for Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/apscc.2007.4414454,2007,Dai,A Uniform Fine-Grain Frame Spreading Algorithm for Avoiding Packet Reordering in Load-Balanced Switches,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/packet.2007.4397029,2007,Qing Zhang,A key-frame-based error resilient coding scheme for video transmission over differentiated services networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/tmm.2006.886282,2007,Begen,An Adaptive Media-Aware Retransmission Timeout Estimation Method for Low-Delay Packet Video,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/milcom.2007.4455263,2007,Al-Zubaidy,Dynamic Scheduling in High Speed Downlink Packet Access Networks: Heuristic Approach,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/mwscas.2007.4488791,2007,Hoseini,Fast estimation of interconnects delay in RLC trees using neural network,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/elmar.2007.4418813,2007,Cvitkovic,High Speed Downlink Packet Access Principles,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/glocom.2007.113,2007,Singh,Normalized Rate Guarantee Scheduler for High Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/icc.2007.84,2007,Al-Zubaidy,Optimal Scheduling Policy Determination for High Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/mnet.2007.314537,2007,Al-Manthari,Packet scheduling in 3.5G high-speed downlink packet access networks: breadth and depth,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/iswpc.2007.342675,2007,Gidlund,Symbol Mapping Diversity and Power Adjustment for High Speed Downlink Packet Access (HSDPA),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/iscc.2007.4381575,2007,Singh,TCP-Friendly Rate Control over High-Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/atc.2008.4760617,2008,Ming-Fong Tsai,A Concurrent Multi-path Transmission Control Scheme to reduce packet reordering latency at the receiver,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/ism.2008.26,2008,Jung,Channel-Adaptive Packet Scheduler for Retransmission-Based Peer-to-Peer Stored-Video Streaming,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/asms.2008.34,2008,Azizan,Satellite High Speed Downlink Packet Access Physical Layer Performance Analysis,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/tvt.2009.2027329,2009,Boujemaa,Delay Analysis of Cooperative Truncated HARQ With Opportunistic Relaying,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1080/00207170902729898,2009,Li,Modelling and robust stability of networked control systems with packet reordering and long delay,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.4304/jcm.4.9.669-680,2009,Thakolsri,QoE-Driven Cross-Layer Optimization for High Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/pv.2010.5706831,2010,Stapenhurst,Adaptive HRD parameter selection for fixed delay live wireless video streaming,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/vetecs.2010.5493990,2010,Chung,Cooperative Diversity with Fast HARQ for Delay-Sensitive Flows,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/gmc.2010.5634583,2010,Li,Design and realization of RLC AM mode in TD-LTE,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/pv.2010.5706813,2010,Li,Forward Error Protection for low-delay packet video,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1016/j.compeleceng.2009.09.002,2010,Chen,Hamiltonian connectivity and globally 3∗-connectivity of dual-cube extensive networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/pcs.2010.5702550,2010,Lin,Influences of frame delay and packet loss between left and right frames in stereoscopic video communications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/pv.2010.5706832,2010,Singh,Quality of Experience estimation using frame loss pattern and video encoding characteristics in DVB-H networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/indin.2010.5549604,2010,Tanigawa,Retransmission method with Network Coding based on reordering delay in wireless LAN,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1587/transcom.e93.b.696,2010,JUNG,Retransmission-Based Distributed Video Streaming with a Channel-Adaptive Packet Scheduler,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/wcnc.2010.5506252,2010,Wu,Selective Random Cyclic Delay Diversity for HARQ in Cooperative Relay,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/pv.2010.5706837,2010,Lin,Subjective experiment and modeling of whole frame packet loss visibility for H.264,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/iceie.2010.5559729,2010,Wang,Two-Phase Packet scheduling for UMTS High Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3;C7,10.3724/sp.j.1146.2010.01310,2011,Sun,Analysis on Packet Reordering under Multi-path Transfers with Round-Robin Packet Assignment,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/qomex.2011.6065685,2011,Garcia,Frame-layer packet-based parametric video quality model for encrypted video in IPTV services,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/infcomw.2011.5928933,2011,Jun Liu,Hard-deadline-based frame filtering mechanism supporting the delivery of real-time video streams,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/cnsi.2011.62,2011,Oh,One-way Delay Estimation Using Packet Intervals for Efficient Retransmission,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/glocomw.2011.6162410,2011,Hurtig,Packet reordering in TCP,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.4103/0377-2063.102302,2012,Heidarinezhad,A QoS-aware Packet Scheduling Scheme in High-speed Downlink Packet Access Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.15373/22778179/aug2013/52,2012,,MPEG Transmission Enabled in High Speed Downlink Packet Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/pv.2012.6229747,2012,Nawaz Minhas,Mobile video sensitivity to packet loss and packet delay variation in terms of QoE,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/acssc.2012.6489241,2012,Marcille,On OFDMA resource allocation for delay constrained HARQ systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/icc.2012.6363694,2012,Choi,On the energy delay tradeoff of HARQ-IR in wireless multiuser systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/apcc.2012.6388101,2012,Seungjoo Ham,Transmission delay analysis of HARQ-ARQ interaction mechanisms for IEEE 802.16m systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.21825/aj.v2i1.762,2012,Coldwell,Unacknowledged Intellect: Scott’s Changing Reputation and an Alternative Victorian Critical Mode,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1299/jsmermd.2013._1p1-c02_1,2013,KAJITANI,1P1-C02 Combining a PDCP (Prosthetic Device Communication Protocol) and an OpenRTM(RT Middleware and Open System),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/iciinfs.2013.6732033,2013,Mohammed Manaz,Delay analysis of small IP packets in GPRS RLC layer,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.4304/jcp.8.11.2735-2742,2013,Ning,UWB-based Receiver Initiated MAC Protocol with Packet Aggregation and Selective Retransmission,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.3724/sp.j.1146.2012.01290,2014,Li,Distortion and Deadline Aware Packet Scheduling for Video Streaming over Wireless,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/icnp.2014.30,2014,Wang,Every Packet Counts: Fine-Grained Delay and Loss Measurement with Reordering,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1186/1687-1499-2014-65,2014,Butt,Individual packet deadline delay constrained opportunistic scheduling for large multiuser systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/glocomw.2014.7063552,2014,Li,Performance analysis and cooperation mode switch in HARQ-based relaying,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.4028/www.scientific.net/amm.513-517.2526,2014,Zhang,The Analysis and Realization of PDCP AM Transmission Mode in LTE System,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/2811587.2811619,2015,Mezzavilla,5G MmWave Module for the ns-3 Network Simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/itc.2015.29,2015,Akin,Backlog and Delay Reasoning in HARQ System,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.5013/ijssst.a.17.42.38,2016,Du,A Video Packet Scheduling Algorithm Based on Delay Proportional Fairness,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.18535/ijecs/v5i11.07,2016,,An Approach of Handling Packet Loss for Delay Sensitive Video Streaming in MANETs,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/iscit.2016.7751604,2016,Niu,Buffer-aided instantly decodable network coding for wireless video broadcasting with unequal packet-priority retransmission,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:1611.04748,2016,Michele Polese,Improved Handover Through Dual Connectivity in 5G mmWave Mobile Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/icton.2016.7550677,2016,Wang,Large-scale optical datacentre networks using hybrid Fibre Delay Line buffers and packet Retransmission,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/fgct.2016.7605069,2016,El Bouchti,Optimal admission control in high speed downlink packet access network,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/iccnc.2016.7440642,2016,Li,"Packet delay, loss and reordering in IPv6 world: A case study",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:1605.03331,2016,Yinan Qi,Quantifying Data Rate and Bandwidth Requirements for Immersive 5G Experience,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/itnec.2016.7560384,2016,Cao,VoLTE coverage improvement by HARQ and RLC segmentation when TTI bundling is ON,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1155/2017/3056475,2017,Li,"A Case Study of IPv6 Network Performance: Packet Delay, Loss, and Reordering",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.3837/tiis.2017.11.010,2017,,A New Dynamic Transmission-Mode Selection Scheme for AMC/HARQ-Based Wireless Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2;A4,arXiv:1711.09386,2017,Haitao Liu,Design and Implementation of a LTE-WiFi Aggregation System based on SDR,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1299/jsmermd.2017.2a2-g06,2017,SHIBUYA,Multi-modal Sensor Control of a Powered 3 DOF Trans-radial Prosthesis on RTM-PDCP linkage Platform,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C5,10.1109/5gwf.2018.8517070,2018,Hamidi-Sepehr,5G NR PDCCH: Design and Performance,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/5gwf.2018.8516944,2018,McCune,5G-NR Bandwidth Efficient Modulation Options for Efficient Link Operation that are Compatible with mmW Transistor Nonlinearities,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/nfv-sdn.2018.8725789,2018,Baranda,Deploying a containerized ns-3/LENA-based LTE mobile Network Service through the 5G-TRANSFORMER platform,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/pimrc.2018.8580897,2018,Cooper,Limited Delay Convolutional Codes for HARQ feedback,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:1808.00277,2018,Yuanwei Liu,Non-Orthogonal Multiple Access for 5G and Beyond,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/lcomm.2018.2856250,2018,Cardieri,Packet Retransmission in D2D Underlay Cellular Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2,arXiv:1810.00568,2018,Tao Yu,Performance Evaluation for LTE-V based Vehicle-to-Vehicle Platooning Communication,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1109/iscas.2018.8351291,2018,Ukon,Video Service Function Chaining with a Real-time Packet Reordering Circuit,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3321349.3321350,2019,Patriciello,An Improved MAC Layer for the 5G NR ns-3 Module,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.7840/kics.2019.44.7.1303,2019,Kwang-nam,Efficient PSS Signal Detection Scheme Applicable to both 5G-NR and TD-LTE,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2;C5;C6,arXiv:1902.06437,2019,Anas El Ankouri,Experimental Assessment of Real-time PDCP-RLC V-RAN Split Transmission with 20 Gbit/s PAM4 Optical Access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2,arXiv:1902.06440,2019,Anas El Ankouri,Experimental Demonstration of Real-time PDCP-RLC V-RAN Split Transmission over Fixed XGS-PON access,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.5573/ieie.2019.56.2.18,2019,Bae,ISC Data Detection Scheme in NR-based 5G Communication System,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2;A3,arXiv:1911.01904,2019,Mojdeh Karbalaee Motalleb,Joint Power Allocation and Network Slicing in an Open RAN System,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:1903.04399,2019,Marco Giordani,LTE and Millimeter Waves for V2I Communications: an End-to-End Performance Comparison,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2;A3,arXiv:1904.13108,2019,Ghizlane Mountaser,Latency Bounds of Packet-Based Fronthaul for Cloud-RAN with Functionality Split,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/5gwf.2019.8911730,2019,Ataie,Minimizing Uplink Delay in Delay-Sensitive 5G CRAN platforms,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/vtcspring.2019.8746600,2019,Frenger,More Capacity and Less Power: How 5G NR Can Reduce Network Energy Consumption,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2;A3,arXiv:1903.09075,2019,Engin Zeydan,On the Impact of Satellite Communications over Mobile Networks: An Experimental Analysis,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2,arXiv:1907.01349,2019,David Guzman,Predictive Network Control in Multi-Connectivity Mobility for URLLC Services,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/iceca.2019.8821836,2019,Patil,Retracted: Accelerating Extended Reality Vision With 5G Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/iceca45616.2019.11391597,2019,Patil,Retraction Notice: Accelerating Extended Reality Vision With 5G Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3337941.3337949,2019,Nizzi,The Role of Network Simulator in the 5G Experimentation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.7840/kics.2019.44.11.2078,2019,Hong,Uplink Adaptive Algorithm for Interference Cancellation Repeater Based on 4G-LTE and 5G-NR Systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/5gwf49715.2020.9221309,2020,Godala,A Deep Learning based Approach for 5G NR CSI Estimation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/5gwf49715.2020.9221182,2020,Civerchia,A Fast and Low Capacity Virtual RAN Recovery based on PDCP Split and Optical Fronthaul Traffic Filtering,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/tsp49548.2020.9163465,2020,Bota,A Minimum Average-Delay Configuration Algorithm for Relay-Assisted HARQ Transmissions,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/5gwf49715.2020.9221156,2020,Vankayala,Accelerated Detection Schemes for PSS in 5G-NR,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1109/eucnc48522.2020.9200911,2020,Gebert,Alternating Transmission of Packets in Dual Connectivity for Periodic Deterministic Communication Utilising Survival Time,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/5gwf49715.2020.9221397,2020,Behera,An Efficient Low-Latency Algorithm and Implementation for Rate-Matching and Bit-Interleaving in 5G NR,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.7840/kics.2020.45.10.1676,2020,So,Auto-Correlation Based Frequency Offset Estimation Algorithm for 5G NR System,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.34218/ijeet.11.5.2020.014,2020,R.K,DELAY IMPROVEMENT USING EFFICIENT HARQ-SCHEDULER IN LTE,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/wcnc45663.2020.9120547,2020,Shirvanimoghaddam,Dynamic HARQ with Guaranteed Delay,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/vtc2020-fall49728.2020.9348797,2020,Su,Effective Capacity Maximization for Multi-Numerology based 5G NR Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/icton51198.2020.9203504,2020,Datsika,End-to-End Delay Performance of Analog Fiber Wireless Architecture for 5G NR Fronthaul,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2101.10451,2020,Vanlin Sathya,"Evolution of Small Cell from 4G to 6G: Past, Present, and Future",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/access.2020.3017148,2020,Yang,HARQ Assisted Short-Packet Communications for Cooperative Networks Over Nakagami-m Fading Channels,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2002.06474,2020,Sherif ElAzzouni,Is Deadline Oblivious Scheduling Efficient for Controlling Real-Time Traffic in Cellular Downlink Systems?,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.7840/kics.2020.45.4.652,2020,So,Low-Complexity 5G NR PSS Detection Algorithm,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2;A3,arXiv:2004.00368,2020,F. Lisi,Multi-Connectivity in 5G terrestrial-Satellite Networks: the 5G-ALLSTAR Solution,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/5gwf49715.2020.9221379,2020,Satya Ganesh Nutan Dev,NRPos: A Multi-RACH Framework for 5G NR Positioning,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/icc40277.2020.9149036,2020,Nadeem,Non-orthogonal HARQ for Delay Sensitive Applications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/cloudtech49835.2020.9365883,2020,Angri,Performance Evaluation of Newly Implemented Resource Blocks (RB) Allocation Schemes on NS-3 simulator for mMTC 5G NR (New Radio) Femtocells,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.4108/eai.13-7-2018.166003,2020,Mahbub,UAV Assisted 5G Het-Net: A Highly Supportive Technology for 5G NR Network Enhancement,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.51466/jeeit2161184037s,2021,Simovska,5G NEW RADIO (5G NR) - AIR INTERFACE IN 5G MOBILE NETWORKS,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/csci54926.2021.00264,2021,Wallace,"A High-Performance 5G/6G Infrastructure for Augmented, Virtual, and Extended Reality",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C4;C5,10.14357/19922264210313,2021,,ANALYSIS OF 5G NR BASE STATIONS OFFLOADING BY MEANS OF NR-U TECHNOLOGY,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.5573/ieie.2021.58.7.14,2021,Kim,An Analysis of Sidelink Throughput in the 5G NR based Cellular V2X Systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/5gwf52925.2021.00048,2021,Jabeen,An ICI-Aware Scheduler for NB-IoT Devices in Co-existence with 5G NR,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.14209/sbrt.2021.1570724043,2021,Luna,Análise da Agregação de Portadoras do NR-5G usando o ns-3,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/access.2021.3062866,2021,Hu,Coding-Based Distributed Congestion-Aware Packet Spraying to Avoid Reordering in Data Center Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/wcnc49053.2021.9417313,2021,Saikrishna,Deep Learning Based Channel Estimation with Flexible Delay and Doppler Networks for 5G NR,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.3390/e23070880,2021,Nadeem,Delay-Sensitive NOMA-HARQ for Short Packet Communications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2109.12048,2021,Alessandro Noferi,Deployment and configuration of MEC apps with Simu5G,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/conftele50222.2021.9435465,2021,Silva,Development and Experimental Validation of a 5G-NR Simulator Supporting Carrier Aggregation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vtc2021-fall52928.2021.9625486,2021,Asada,HARQ Using Hierarchical Tree-Structured Physical Channel Identifiers in NOMA-Based Random Access for Multi-Packet Reception,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2112.14240,2021,Vanlin Sathya,Heterogenous Networks: From small cells to 5G NR-U,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/vtc2021-fall52928.2021.9625472,2021,Hoefel,IEEE 802.11be: Performance of Chase Combining HARQ Protocol with LDPC over Channels with Doppler Spread and Feedback Delay,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.7840/kics.2021.46.10.1572,2021,Kim,Improving Decoding Performance of 5G NR PBCH by the Altering Subcarrier Mapping Scheme,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/access.2021.3118959,2021,de Morais Alves,Information-Theoretically Secure String Commitments Based on Packet Reordering Channels,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/access.2021.3111759,2021,Lapin,Joint Delay and Phase Discriminator Based on ESPRIT for 5G NR Positioning,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/vtc2021-fall52928.2021.9625526,2021,Jin,MPPP-HARQ: A HARQ Scheme with Multi-Packet Retransmission and Packet-wise Polarization,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/5gwf52925.2021.00062,2021,Ponnamreddy,Method to Handle BWP Inactivity Timer to Reduce Latency and to Improve Throughput in 5G Devices,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/tvt.2021.3058402,2021,Gemici,Modeling Queuing Delay of 5G NR With NOMA Under SINR Outage Constraint,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3460797.3460803,2021,Koutlia,Novel radio environment map for the ns-3 NR simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3460797.3460809,2021,Bojović,Realistic beamforming design using SRS-based channel estimate for ns-3 5G-LENA module,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/tsp52935.2021.9522659,2021,Baumgartner,Simulation of 5G and LTE-A Access Technologies Via Network Simulator NS-3,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1007/s41870-021-00623-z,2021,Mahbub,Unmanned aerial vehicle-collaborative 5G: a cooperative technology for enhancement of 5G NR,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1016/j.procs.2022.03.064,2022,Larrañaga,5G NR Configured Grant in ns-3 Network Simulator for Ultra-Reliable Low Latency Communications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C5,10.28948/ngumuh.1088264,2022,MUTLU,5G NR PDSCH'de tek kullanıcı MIMO'nun dizin kazanç analizleri,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1364/cleo_at.2022.jth3b.52,2022,Lin,A Fiber-FSO-5G Wireless Convergent System for Simultaneous Transmission of 5G MMW and 5G NR Sub-THz Signals,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.5573/ieie.2022.59.8.3,2022,Kim,Adaptive Numerology-DMRS Technique to Maintain Data Throughput-based QoS in 5G NR V2X,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.5573/ieie.2022.59.2.14,2022,Kim,An Analysis of 5G NR Uplink Data Throughput for Cellular V2X Application,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C4;C5,10.34832/elsv.2022.27.2.003,2022,ФОКИН,BEAM ALIGNMENT PROCEDURES FOR 5G NR DEVICES,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2208.10279,2022,Ferhat Ozgur Catak,Defensive Distillation based Adversarial Attacks Mitigation Method for Channel Estimation using Deep Learning Models in Next-Generation Wireless Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.23919/eusipco55093.2022.9909950,2022,Shi,Distributed 5G NR-Based Integrated Sensing and Communication Systems: Frame Structure and Performance Analysis,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/argencon55245.2022.9939905,2022,Fonseca,Easy5G: Software for Simulation and Study of 5G NR Interface,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/twc.2021.3120271,2022,Wu,Efficient Allocation of the Amount of Radio Resources in 5G NR to Efficient Allocation of Radio Resources in 5G NR,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.31673/2412-9070.2022.020711,2022,,Evaluation of the infocommunication network current state based on time series analysis,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3532577.3532600,2022,Jörke,From LENA to LENA-NB: Implementation and Performance Evaluation of NB-IoT and Early Data Transmission in ns-3,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/blackseacom54372.2022.9858290,2022,Dayi,Improving 5G NR Uplink Channel Estimation with Artificial Neural Networks: A Practical Study on NR PUSCH Receiver,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/vtc2022-spring54318.2022.9860924,2022,Kwon,Learning-based Power Delay Profile Estimation for 5G NR via Advantage Actor-Critic (A2C),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.7840/kics.2022.47.2.221,2022,Choi,Low-Complexity RTT Estimation Algorithm Using 5G NR PRACH,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C7,10.1145/3542929.3563502,2022,Wang,Minimizing packet retransmission for real-time video analytics,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2209.13007,2022,Ferhat Ozgur Catak,Mitigating Attacks on Artificial Intelligence-based Spectrum Sensing for Cellular Network Signals,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/melecon53508.2022.9843098,2022,Badini,NS-3-based 5G Satellite-Terrestrial Integrated Network Simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.35778/1742-000-043-022,2022,Abosdel,Network Simulation And Implementation Of 5G NR Network In Tarhounah City,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.23919/wiopt56218.2022.9930612,2022,Goel,Optimization of ARQ Distribution for HARQ Strategies in Delay-Bounded Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/fnwf55208.2022.00116,2022,Pusapati,Simulation of NR-V2X in a 5G Environment using OMNeT++,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1038/s41598-022-20593-x,2022,Golestanifar,"Varactor-tuned wideband band-pass filter for 5G NR frequency bands n77, n79 and 5G Wi-Fi",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1;C5,arXiv:2202.04135,2022,Biljana Bojovic,ns-3 and 5G-LENA Extensions to Support Dual-Polarized MIMO,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.23919/icact56868.2023.10079674,2023,Hong,5G NR based initial access procedure simulation environment implementation including system information using ns-3 simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2311.06938,2023,Reem M. Alzhrani,5G Networks and IoT Devices: Mitigating DDoS Attacks with Deep Learning Techniques,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.51202/0042-1758-2023-13-17,2023,Kafka,5G-Alternative: Dect NR+,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1109/fcn60432.2023.10543791,2023,Yu,A Prototype for High-Efficiency WiFi-5G Dual-Sensing and Dual-Connectivity Network,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1186/s13638-023-02317-5,2023,Tuninato,A comprehensive study on the synchronization procedure in 5G NR with 3GPP-compliant link-level simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C4;C5,10.34832/elsv.2023.48.11.010,2023,Ермолаев,ALGORITHMS FOR ENERGY SAVING IMPROVEMENT OF USER EQUIPMENT IN 5G NR COMMUNICATION SYSTEMS. PART I,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.7840/kics.2023.48.8.970,2023,Jung,Analysis of Physical Layer Standard Specifications and Technologies for 5G NR-Unlicensed,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.14801/jkiit.2023.21.12.129,2023,Ji,Design and Performance Analysis of 5G NR V2X-based Sensor Data Sharing System,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1016/j.comnet.2023.110063,2023,Chang,Dynamic extended sigmoid-based scheduling with virtualized RB allocation for maximizing frequency numerology efficiency in 5G/B5G NR networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3592149.3592163,2023,Cao,Efficient PHY Layer Abstraction for 5G NR Sidelink in ns-3,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3592149.3592159,2023,Koutlia,Enabling QoS Provisioning Support for Delay-Critical Traffic and Multi-Flow Handling in ns-3 5G-LENA,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/icassp49357.2023.10095827,2023,Ding,HARQ Delay Minimization of 5G Wireless Network with Imperfect Feedback,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C4,10.46460/ijiea.1155627,2023,ÇALIŞIR,Implement of LLRnet to 5G-NR on Link-Level Simulation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.3390/s23020910,2023,Riviello,Implementation of Deep-Learning-Based CSI Feedback Reporting on 5G NR-Compliant Link-Level Simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.11591/eei.v12i3.4713,2023,Salih,Improving FEC layer frame for DVB-S2 link system based on 5G NR polar coding,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.3390/s23156855,2023,Zheng,Inner-Frame Time Division Multiplexing Waveform Design of Integrated Sensing and Communication in 5G NR System,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1007/s12046-023-02145-9,2023,Khan,Investigation of 5G NR physical layer enablers for URLLC: a simulation study,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2306.09164,2023,Shuangfeng Han,Network Architecture Design toward Convergence of Mobile Applications and Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/icct59356.2023.10419612,2023,Shao,Single-Symbol Iteration Based Delay-Locked Loop for 5G NR Positioning,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C4;C5,10.33140/jctcsr.02.01.03,2023,,Strategies For 5g Nr Networks Distribution In Rwanda,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1049/icp.2023.1371,2023,Raghunandan,Throughput characterization of 5G-NR broadband satellite networks using omnet++ based system level simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2309.16680,2023,Liu Cao,Toward 6G Sidelink Reliability: MAC PRR Modeling for NR Mode 2 SPS and ns-3 Validation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1145/3607546.3616806,2023,Cao,Towards Optimising Transport Protocols on the 5G Edge for Mobile Augmented Reality,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/ciot63799.2024.10757162,2024,Accurso,(DEMO) WTTool: A Visual Web-based Topology Generator and 5G Network Simulator with ns-3,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2404.10643,2024,Conrado Boeira,A Calibrated and Automated Simulator for Innovations in 5G,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2401.04626,2024,Angelo Feraudo,A Novel OMNeT++-based Simulation Tool for Vehicular Cloud Computing in ETSI MEC-compliant 5G Environments,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C4;C5,10.34832/elsv.2024.50.1.004,2024,Ермолаев,ALGORITHMS FOR ENERGY SAVING IMPROVEMENT OF USER EQUIPMENT IN 5G NR COMMUNICATION SYSTEMS. PART II,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2404.05296,2024,Wendlasida Ouedraogo,Can Edge Computing fulfill the requirements of automated vehicular services using 5G network ?,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/ictc62082.2024.10827448,2024,Kim,Conformance Testing on 5G NR PUSCH Software Link-Level Simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.5302/j.icros.2024.23.0165,2024,Kim,Connected Lane Merge System Through Driving Trajectory Sharing Based on 5G-NR-V2X,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.55648/spt-2024-1-341,2024,Nosov,Determining the data transfer rate in the 5G NR network,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/icoin59985.2024.10572115,2024,Lee,Development on Open-RAN Simulator with 5G-LENA,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.17513/srts.1474,2024,Shepelev,EVOLUTION OF RADIO ACCESS TECHNOLOGIES FOR V2X COMMUNICATIONS: IEEE 802.11BD &amp; 5G NR V2X,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/mcom.003.2300747,2024,Sampath,Enabling Extended Reality Over 5G with Distributed Computing,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/dicct61038.2024.10533154,2024,Raghavi,Enabling Seamless Mobility in 5G NR Networks Using NS-3 and 4G Core Integration,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3659111.3659118,2024,Villegas,Extending QoS-aware scheduling in ns-3 5G-LENA: A Lyapunov based solution,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1016/j.adhoc.2023.103328,2024,da Silva Brilhante,Handover optimisation for high-capacity low-latency 5G NR mmWave communication,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C5;C6,10.21293/1818-0442-2024-27-1-44-48,2024,,Implementation of encryption in the PDCP protocol of 5G NR network,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.7840/kics.2024.49.9.1229,2024,Back,Improving Performance of 5G NR PBCH by the Altering Rate Matching Scheme,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.52340/gs.2024.06.02.29,2024,Murjikneli,Investigation Carrier Aggregation in 4G LTE and 5G NR Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2404.17472,2024,Biljana Bojovic,"MIMO in network simulators: Design, implementation and evaluation of single-user MIMO in ns-3 5G-LENA",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/icieam60818.2024.10554060,2024,Larionov,Methodology for Analyzing the Performance of 5G-NR Networks During Initial Planning Without Deployment Using the NS-3 Network Simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.17513/srts.1467,2024,Shepelev,NR REDCAP TECHNOLOGY (PHASE 2) OF IOT SERVICES ON A 5G NETWORK,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3659111.3659114,2024,Frangulea,NR-U and Wi-Fi Coexistence in sub-7 GHz bands: Implementation and Evaluation of NR-U Type 1 Channel Access in ns-3,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2406.15638,2024,Antor Hasan,Root Cause Analysis of Anomalies in 5G RAN Using Graph Neural Network and Transformer,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2406.01888,2024,Archana Bura,Windex: Index-Driven Contextual Scheduler for Scalable Service Guarantees in NextG Cellular Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/gcwkshps68340.2025.11590969,2025,Nakao,"""Come Back Later"": LLM-assisted Mitigation of 5G Core AMF Signaling Storms with Dynamic Retry Timer in SCTP",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1;C5,arXiv:2508.09708,2025,Thomas Fehrenbach,3GPP NR V2X Mode 2d: Analysis of Distributed Scheduling for Groupcast using ns-3 5G LENA Simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/iaict65714.2025.11101467,2025,Kurniawan,5G NR Coverage and Capacity Planning at 26 GHz: Insights from Urban Micro Model Simulation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/access.2025.3563983,2025,Tuninato,5G New Radio for Non-Terrestrial Networks: Analysis and Comparison of HARQ and RLC ARQ Performance Over Satellite Links,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3747204.3747216,2025,Ferreira,5G-LENA Alternative Rank and Precoding Matrix Indicator Selection Techniques,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:2502.20320,2025,Azuka Chiejina,ACCORD: Application Context-aware Cross-layer Optimization and Resource Design for 5G/NextG Machine-centric Applications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1109/ictc66702.2025.11388990,2025,Kim,Adaptive PDCP Duplication for Reliability Enhancement,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1016/j.simpat.2025.103162,2025,Carvalho,Analysis and optimizations of PMI and rank selection algorithms for 5G NR,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/smartindustrycon65166.2025.10985985,2025,Larionov,Approach for Analyzing the Performance of 5G Networks During the Initial Planning Phase Without Deployment Using the NS-3 Network Simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.31673/2412-9070.2025.027904,2025,,Calculated estimates of the computer network time parameters,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/comnetsat68601.2025.11324632,2025,Aufa,Capacity Planning and Simulation of 5G NR Network at 3.5 GHz Across Nine Development Zones of Ibu Kota Nusantara (IKN),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.5753/sbrc.2025.6372,2025,Sebastião,Channel-Aware Federated Analytics in B5G/6G Networks: Dynamic Power Allocation with NS-3 5G-LENA,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3747204.3747217,2025,Keshtiarast,Coexistence Analysis of Wi-Fi 6E and 5G NR-U in the 6 GHz Band,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1;C5,10.1109/ictc66702.2025.11388811,2025,Hwang,Development of PDCP-UL protocol stack supporting 5G NR base station,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2508.04004,2025,Tanguy Ropitault,Enabling Site-Specific Cellular Network Simulation Through Ray-Tracing-Driven ns-3,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/access.2025.3595675,2025,Mazumdar,Enriched HARQ Feedback for Link Adaptation in 6G: Optimizing Uplink Overhead for Enhanced Downlink Spectral Efficiency,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3747204.3747222,2025,Kim,Evolving 5G-LENA Towards 6G: Integrating AI for Intelligent Scheduling of Multi-Flow Traffic,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3747204.3747211,2025,Albuquerque,Flexible Channel Model Configuration for Scalable 5G-LENA Simulations,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:2508.15087,2025,Jashanjot Singh Sidhu,From 5G RAN Queue Dynamics to Playback: A Performance Analysis for QUIC Video Streaming,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3747204.3747213,2025,Ashtari Gargari,"Improving 5G-LENA: Multiple Panel Antenna Support, Kronecker Beamforming and RSRP-Based Attachment",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C3,10.1109/lwc.2025.3591624,2025,Wang,Low-Latency Short-Packet Communication in Downlink HARQ-IR-NOMA Systems,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1109/incet64471.2025.11139992,2025,T M,Low-Power Wearable Cardiopulmonary Monitoring Device with Seamless Dual-Network Connectivity for Real-Time Health Monitoring,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1049/icp.2024.4609,2025,Raghunandan,Machine learning based throughput prediction in 5G NR non-terrestrial networks using system-level simulator,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A4,arXiv:2501.17964,2025,Fabian Ihle,Packet Level Resilience for the User Plane in 5G Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2508.21783,2025,Mohamed Seliem,QoS-Aware Proportional Fairness Scheduling for Multi-Flow 5G UEs: A Smart Factory Perspective,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/mswim67937.2025.11309231,2025,Schott,REMLAB: Full-Stack ns-3 Framework for REM-Based Location-Aided Beam Management in 5G-NR Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:2501.19109,2025,Anudeep Karnam,Reliability Modeling for Beyond-5G Mission Critical Networks Using Effective Capacity,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3747204.3747214,2025,Ferreira,SARA: Sub-band Aware Resource Assignment for 5G-LENA,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2508.12785,2025,Mohamed Seliem,SDAP-based QoS Flow Multiplexing Support in Simu5G for 5G NR Simulation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/lwc.2025.3543452,2025,Lee,Sequential Overlapping HARQ Durations With Guaranteed Delay,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:2510.25281,2025,Lukas Prause,TCP ROCCET: An RTT-Oriented CUBIC Congestion Control Extension for 5G and Beyond Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2,arXiv:2506.09502,2025,Jin Cao,The Security Overview and Analysis of 3GPP 5G MAC CE,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2503.13402,2025,Farhad Rezazadeh,Toward Generative 6G Simulation: An Experimental Multi-Agent LLM and ns-3 Integration,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1109/cscn67557.2025.11230721,2025,Nodehi,Towards Efficient End-to-End Connectivity in B5G-NTN: in orbit UPF and Dual Connectivity,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2507.15670,2025,Rosario Patanè,Vehicular Cloud Computing: A cost-effective alternative to Edge Computing in 5G networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2611.13437,2026,Sreevikram Rajaraman,5G CATS: 5G-Based Cryptographic Authorization Against Trafficking of Semiconductor Devices,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2607.00704,2026,Ana Larrañaga,5G Configured Grant Scheduling for 5G-TSN Integration for the Support of Industry 4.0,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.47390/ydif-y2026v2i19/n04,2026,Seytnazarova,5G NR SLICE‘LARI TRAFIGINI TAVSIFLASH UCHUN EHTIMOLIY TAQSIMOTLARNI TANLASHNING QIYOSIY TAHLILI,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.47390/ydif-y2026v2i19/n07,2026,Seytnazarova,5G NR TARMOQLARIDA GETEROGEN TRAFIKNI MODELLASHTIRISH VA RADIORESURSLARNI TAQSIMLASH BO‘YICHA ADABIYOTLAR TAHLILII,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4;C5,10.1145/3789240.3827591,2026,Chiu,5G-NR NTN Link-to-System simulation in ns-3-NTN,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/meditcom67211.2026.11641115,2026,Lin,A Comparative Study of an Openairinterface 5G NR UE Implementation and a Commercial 5G UE,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.33395/sinkron.v10i3.16154,2026,Yuhanef,A Measurement-Driven And Capacity-Aware Framework For 5G NR NSA Deployment,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1;C5,arXiv:2606.18763,2026,Ana Larrañaga,An open-source implementation and validation of 5G NR Configured Grant for URLLC in ns-3 5G LENA: a scheduling case study in Industry 4.0 scenarios,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2612.12787,2026,Adhyadesh Dahal,"Benchmarking the Maturity of Large Language Models for O-RAN: Knowledge, Network-State Interpretation, and Intent-Driven Control with Simulator-Verified Scoring",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.33140/jsndc.06.03.05,2026,Guel,CDL vs TDL in 5G-NR mmWave: A 3GPP-Compliant Performance Evaluation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.31673/2412-9070.2026.017408,2026,,COMPREHENSIVE ANALYSIS OF THE IMPACT OF RADIO ELECTRONIC INTERFERENCE ON QoS PARAMETERS IN Wi-Fi 6 NF 5G NR NETWORKS,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A5,arXiv:2604.26080,2026,Haoran Wan,"CellTwin: Reproducible Cellular Network Emulation via High Resolution, in situ Measurement-Driven ML",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2611.13516,2026,Abdul Wadud,Confidence-Aware xApp Conflict Triage in Open RAN: A Closed-Loop ns3-oran Evaluation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:2610.31598,2026,Babak Azkaei,Controlled Radio Fault Injection and Telemetry Evaluation for Open 5G RANs,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/vnc69225.2026.11629160,2026,Bigge,D-V2X: Exploring DECT NR+ for 5G NR Vehicular Ad-Hoc Networks Beyond C-V2X,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.62346/ijcn_v14_no2_26_05,2026,G,Design and Simulation of Hexagonal Microstrip Patch Antenna for 5G NR n79 Band Communications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.1109/iswcs69382.2026.11714164,2026,Shabbir,Dynamic Optimisation of 5G RRC Inactivity Timer: A Pareto-Optimal Approach,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A2,arXiv:2607.01583,2026,Lawrence Obiuwevwi,Enabling Real-Time AI in O-RAN: Deploying and Measuring AI Inside a Near-RT RIC xApp,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1145/3837358.3837362,2026,Karachalios,Enhancing the ns-3 5G-LENA Simulator with Capabilities for Flexible and Dynamic RAN Slicing Scenarios,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2603.20971,2026,Leonard Kleinberger,FLEX: Joint UL/DL and QoS-Aware Scheduling for Dynamic TDD in Industrial 5G and Beyond,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2611.30695,2026,Navid Keshtiarast,Hierarchical Multi-Timescale Deep Reinforcement Learning for QoS-Aware AI-RAN Configuration,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/edm69524.2026.11632233,2026,Popovich,Hybrid PMI Selection for Codebook-Based MIMO in 5G NR Under CSI Feedback Delay and High Mobility,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1922/comdem.v3i6s.18989,2026,Ravi Shankar,Impact of Post-Quantum Key-Exchange Storms on Delay-Critical Traffic in 5G NR and 6G-Oriented mmWave Scenarios,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:2608.01668,2026,Víctor Vilchez,LEO-Aware DRL Meta-Scheduler for 5G Non-Terrestrial Network Slicing,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A4,arXiv:2610.02296,2026,Simhadri Podala Narasimha,Line-Rate GTP-U Admission Control at the Edge of a Cloud-Native 5G Core: An XDP-Based Design for Kubernetes-Hosted User Plane Functions,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/itoec69754.2026.11732762,2026,Liu,Link Budget Analysis of 5G AeroMACS Extended to Low-Altitude Application Scenarios,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2607.22654,2026,Abdullah Anjum,MINT-V2X: A Mobility-Integrated Network Trajectory Dataset for Predictive Resource Management,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.1109/mobiwac71698.2026.11833532,2026,Darabi,MU-MIMO with Type-II Codebook Precoding and User Grouping in ns-3 5G-LENA,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1109/mswim71682.2026.11833252,2026,Abed,NR-NTN-SIM: Bridging 5G NR Access and Dynamic LEO Topology in Full-Stack NTN Simulation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2609.20578,2026,Rasheed Bello,NS3Learn: Transferring 5G NR Mode-2 Reception Realism from ns-3 to the Veins/SUMO Stack for Connected-Vehicle Safety Assessment,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2610.02370,2026,Zifan Zhang,Network-in-the-Loop at Scale: GPU-Batched 5G Simulation for Massively Parallel Robot Learning,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A4,arXiv:2602.04825,2026,Achilles Machumilane,On Dual Connectivity in 6G Leo Constellations,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.31673/2412-9070.2026.024513,2026,,Primary estimates of the cannel switched telecommunications network time characteristics,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A4,arXiv:2609.16611,2026,Hongbo Xing,Reassessing 3GPP NR CSI Codebook Structures in Near-Field Channels: Finite-Feedback Multilayer Precoding and Design Insights,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2608.14386,2026,Mohamed Seliem,"Scaling 5G-TSN Bridges: Operating Regimes, Scheduling, and Time Synchronisation Under Heterogeneous Industrial Traffic",excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.5626/jok.2026.53.3.265,2026,Lee,Throughput-aware and DQN-based Heterogeneous Interface Selection Mechanism in 5G NR-V2X Environments,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A3,arXiv:2605.16735,2026,Kasidis Arunruangsirilert,Transformer-Based MCS Prediction for 5G Multicast-Broadcast Services (MBS),excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C6,10.1109/rcar70436.2026.11765883,2026,Lv,VC-Net: A Vessel Connectivity-Aware Dual-Decoder Network With Connectivity-Aware Loss for OCTA Image Segmentation,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/lwc.2026.3655486,2026,Abidrabbu,Variable-Length IR-HARQ for Delay-Robust Throughput in Finite Blocklength RSMA Networks,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+A1,arXiv:2604.04616,2026,Mohamed Seliem,nascTime: A Full-Stack 5G-TSN Bridge Simulation Framework with SDAP-Based QoS Mapping and IEEE 802.1AS Transparent Clock,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C1,10.34832/elsv.2026.81.7.009,2026,Моченов,Определение условий обеспечения ЭМС сетей ТВ-вещания и 5G/IMT-2020 (NR) в диапазоне частот ниже 1 ГГц,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C5,10.18137/rnu.v9187.26.03.p.130,2026,Вейлер,Оптимизация протокола 5G RLC для высокоскоростной передачи данных с низкими задержками в сетях Open RAN на платформе ARM,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C4,10.1016/j.compeleceng.2026.111695,2027,Ahmad,Digital twin and 5G NR V2X enabled vehicular fog computing framework for delay-sensitive distributed applications,excluded,"cellular or packet networks, but neither receive path nor XR service over NR"
+C2,10.1109/iscas.2005.1464780,,Mingcui Zhou,A Closed-form Delay Formula for On-Chip RLC Interconnects in Current-Mode Signaling,excluded,other field
+C2,10.1109/test.2004.1387377,,Zhou,Analysis of delay caused by bridging faults in RLC interconnects,excluded,other field
+C2,10.1109/iscas.2005.1464822,,Coulibaly,Analytical Crosstalk Noise and Its Induced-Delay Estimation for Distributed RLC Interconnects under Ramp Excitation,excluded,other field
+C2,10.1109/isscs.2005.1511341,,Coulibaly,Analytical delay computation for arbitrary distributed RLC trees,excluded,other field
+C2,10.1109/mwscas.2004.1354026,,Coulibaly,Analytical ramp delay model for distributed on-chip RLC interconnects,excluded,other field
+C2,10.1109/melcon.1998.692499,,Un,Calculation of delay and rise times for uniformily distributed RLC line,excluded,other field
+C6,10.1109/emwrts.1996.557937,,Caironi,Context reorder buffer: an architectural support for real-time processing on RISC architectures,excluded,other field
+C2,10.1109/dac.1999.782048,,Ismail,Equivalent Elmore delay for RLC trees,excluded,other field
+C2,10.1109/asic.1997.617004,,Hashimoto,Input reordering for power and delay optimization,excluded,other field
+C2,10.1109/iscas.2005.1464658,,Guoqing Chen,Low Power Repeaters Driving RLC Interconnects with Delay and Bandwidth Constraints,excluded,other field
+C2,10.1109/asic.1998.723040,,Ismail,Optimum repeater insertion based on a CMOS delay model for on-chip RLC interconnect,excluded,other field
+C2,10.1109/icwsi.1993.255252,,Sriram,Performance driven MCM routing using a second order RLC tree delay model,excluded,other field
+C6,10.1002/nav.3800110308,1964,Parker,Economical reorder quantities and reorder points with uncertain demand,excluded,other field
+C6,10.1002/nav.3800240415,1977,Matthews,Computation of constrained optimum quantities and reorder points for time‐weighted backorder penalties,excluded,other field
+C6,10.1080/00207547808929995,1978,MUHLEMANN,"A general reorder quantity-reorder level (<i>&gt;Q, r</i>) inventory model with complex shortage cost structure",excluded,other field
+C6,10.1057/jors.1981.5,1981,Ray,Computation of Reorder Levels When the Demands are Correlated and the Lead Time Random,excluded,other field
+C6,10.1108/eb014539,1982,Lau,"Determining the Reorder Point, Protection Level and Lead Time Demand of an Inventory Item",excluded,other field
+C6,10.1080/00207548608919808,1986,LAPORGE,Time-phased reorder models for non-instantaneous receipt,excluded,other field
+C6,10.1080/02331938808843375,1988,Srinivasan,"Analysis of<i>s, S</i>inventory systems with general lead time and demand distribution and adjustable reorder size",excluded,other field
+C6,10.1016/0377-2217(91)90064-3,1991,Matta,Cost function for a periodic reorder-point system with time dependent replenishment costs,excluded,other field
+C2,10.1109/iscas.1996.541944,1996,Kahng,An analytical delay model for RLC interconnects,excluded,other field
+C2,10.1109/iccd.1997.628872,1997,Arunachalam,CMOS gate delay models for general RLC loading,excluded,other field
+C6,10.1287/mnsc.44.12.s221,1998,Chen,"Echelon Reorder Points, Installation Reorder Points, and the Value of Centralized Demand Information",excluded,other field
+C6,10.1080/00207720210136685,2002,Ouyang,Lot size reorder point inventory model with controllable lead time and set-up cost,excluded,other field
+C6,10.1016/s0377-2217(03)00366-7,2004,Pan,Optimal reorder point inventory models with variable lead time and backorder discount considerations,excluded,other field
+C2,10.1109/norchp.2005.1597035,2005,Coulibaly,Time-delay estimation: two comparative models for distributed on-chip RLC interconnects under ramp excitation,excluded,other field
+C6,10.1016/j.cie.2006.02.005,2006,Seo,Controlling general multi-echelon distribution supply chains with improved reorder decision policy utilizing real-time shared stock information,excluded,other field
+C7,10.1109/packet.2007.4397020,2007,Jammeh,Delay-based congestion avoidance for video communication with fuzzy logic control,excluded,other field
+C7,10.1109/packet.2007.4397039,2007,Baccichet,Low-delay peer-to-peer streaming using scalable video coding,excluded,other field
+C7,10.1109/milcom.2007.4455094,2007,Delay,Managing Video in a One Frame per Second Environment,excluded,other field
+C2,10.1016/j.vlsi.2006.06.001,2007,Kaushik,Waveform analysis and delay prediction for a CMOS gate driving RLC interconnect load,excluded,other field
+C6,10.1021/cen-v085n008.obc,2007,,"When It's Time To Reorder, We're Just A Click Away.",excluded,other field
+C2,10.1109/date.2009.5090779,2009,Ye Tao,Decoupling capacitor planning with analytical delay model on RLC power grid,excluded,other field
+C7,10.1109/packet.2009.5152146,2009,Ma,Frame loss error concealment for spatial scalability using hallucination,excluded,other field
+C7,10.1109/packet.2009.5152147,2009,Cheung,Generation of redundant frame structure for interactive multiview streaming,excluded,other field
+C6,10.1109/ictm.2009.5412949,2009,Zhu,Modeling and simulation of influence effect of water lead-time on reorder point,excluded,other field
+C7,10.1109/packet.2009.5152161,2009,Yao Wang,Modeling rate and perceptual quality of scalable video as functions of quantization and frame rate and its application in scalable video adaptation,excluded,other field
+C2,10.1109/dcas.2009.5505769,2009,Roy,RLC interconnect modeling using delay algebraic equations,excluded,other field
+C2,10.1088/1674-1056/19/7/077802,2010,Zhang-Ming,A multilevel nano-scale interconnection RLC delay model,excluded,other field
+C6,10.1631/jzus.a1001096,2010,Tamura,Dynamic robust optimal reorder point with uncertain lead time and changeable demand distribution,excluded,other field
+C7,10.1109/pv.2010.5706823,2010,Liu,Frame layer rate control for dual frame motion compensation,excluded,other field
+C2,10.1109/icdecom.2011.5738480,2011,Sahoo,An Explicit Delay Model for On-Chip VLSI RLC Interconnect,excluded,other field
+C2,10.1109/tvlsi.2009.2032288,2011,Roy,Efficient Delay and Crosstalk Modeling of RLC Interconnects Using Delay Algebraic Equations,excluded,other field
+C7,10.1049/ic.2011.0102,2011,Suherman,Improving real time video surveillance performance using inter-frame retransmission,excluded,other field
+C2,10.1109/edaps.2011.6213729,2011,Deschacht,Optimum repeater insertion to minimize the propagation delay into 32nm RLC interconnect,excluded,other field
+C2,10.1109/milcom.2011.6127697,2011,Roy,Weak signal sensing using empirical mode decomposition and stochastic data reordering,excluded,other field
+C7,10.1109/icmew.2012.25,2012,McGarry,Minimizing Video Retransmission Delay and Energy Consumption with Caching Routers,excluded,other field
+C6,10.1109/time-e.2013.6611976,2013,Hidayat,Two-echelon inventory model with controllable reorder point and lead time subject to service level constraint,excluded,other field
+C2,10.1109/iscas.2014.6865744,2014,Sanaullah,Analysis of RLC interconnect delay model using second order approximation,excluded,other field
+C6,10.1016/j.cor.2014.03.011,2014,Heydari,Coordinating supplier׳s reorder point: A coordination mechanism for supply chains with long supplier lead time,excluded,other field
+A3,arXiv:1501.00203,2014,Feilu Liu,Small Cell Traffic Balancing Over Licensed and Unlicensed Bands,excluded,other field
+C6,10.1089/brain.2014.0250,2014,Keilholz,The Neural Basis of Time-Varying Resting-State Functional Connectivity,excluded,other field
+C7,10.1109/lcomm.2015.2422297,2015,Bae,Optimal Retransmission-Based Broadcasting Under Delivery Deadline Constraint,excluded,other field
+C2,10.1080/02286203.2015.1077009,2015,Jadav,RLC equivalent RC delay model for global VLSI interconnect in current mode signalling,excluded,other field
+C6,10.1089/brain.2016.0454,2016,Thompson,On Stabilizing the Variance of Dynamic Functional Brain Connectivity Time Series,excluded,other field
+C6,10.1109/tsmc.2016.2560698,2017,Li,A Robust Reorder-Time/Order-Quantity Policy Under Invisible Stock Loss,excluded,other field
+C7,10.1145/3210424.3210430,2018,D'Aronco,A Bayesian Bandit Approach to Adaptive Delay-based Congestion Control,excluded,other field
+C6,10.1504/ijpm.2018.10010978,2018,Ghafour,Optimising safety stocks and reorder points when the demand and the lead-time are probabilistic in cement manufacturing,excluded,other field
+A4,arXiv:1907.04567,2019,Markus Amend,A Framework for Multiaccess Support for Unreliable Internet Traffic using Multipath DCCP,excluded,other field
+A5,arXiv:1902.04067,2019,Abubakr O. Al-Abbasi,Multi-tier Caching Analysis in CDN-based Over-the-top Video Streaming Systems,excluded,other field
+C6,10.34218/ijm.10.6.2019.022,2019,BHAVSAR,SELECTION OF REORDER POINT WHEN DEMAND IS VARIABLE AND ALSO LEAD TIME IS VARIABLE WITH DIFFERENT SIGNIFICANCE LEVEL TO DEMAND DEVIATION &amp; LEAD DEVIATION,excluded,other field
+A2,arXiv:1908.03113,2019,Hui Dan,The Periodic Dilation Completeness Problem: Cyclic vectors in the Hardy space over the infinite-dimensional polydisk,excluded,other field
+A5,arXiv:2012.05410,2020,Elisa Bertino,Artificial Intelligence at the Edge,excluded,other field
+C7,10.1145/3386292.3397117,2020,Nguyen,H2BR,excluded,other field
+A3,arXiv:2011.03565,2020,Wei An,Keep the bursts and ditch the interleavers,excluded,other field
+C4,10.54531/bqwv4810,2021,Ojo,45 Simulation XR: An Extended Reality Learning Experience,excluded,other field
+A2,arXiv:2111.05398,2021,Juan Manzur,A weighted composition semigroup related to three open problems,excluded,other field
+C6,10.31673/2412-9070.2021.040306,2021,,Digital transformation: urgent time requirement,excluded,other field
+C6,10.1080/1751696x.2021.1888215,2021,Paphitis,"Diversity, connectivity and change",excluded,other field
+C6,10.24052/ijbed/v09n01/art-03,2021,,Just in time: Will Putin's revitalized Northern Sea Route reorder global shipping?,excluded,other field
+A2,arXiv:2106.01200,2021,Karel in 't Hout,Numerical valuation of American basket options via partial differential complementarity problems,excluded,other field
+C6,10.25103/jestr.142.08,2021,Sorooshian,Supply Reorder Point in Response to Lead-Time Uncertain Demand,excluded,other field
+C6,10.1089/brain.2021.0015,2022,Savva,A Wavelet-Based Approach for Estimating Time-Varying Connectivity in Resting-State Functional Magnetic Resonance Imaging,excluded,other field
+C4,10.46354/i3m.2022.emss.050,2022,,Evaluation of risk awarness by Simulation and Extended reality in industrial plant,excluded,other field
+A5,arXiv:2201.03484,2022,Shaoyu Chen,Instant Reality: Gaze-Contingent Perceptual Optimization for 3D Virtual Reality Streaming,excluded,other field
+A1,arXiv:2203.13511,2022,Alessandro Noferi,Rapid prototyping and performance evaluation of MEC-based applications,excluded,other field
+A3,arXiv:2208.00086,2022,Sahar Allahkaram,URLLC with Coded Massive MIMO via Random Linear Codes and GRAND,excluded,other field
+C6,10.52885/pah.v2i2.105,2022,Panaitescu,Use of Time Reorder as a Literary Plot Device,excluded,other field
+C6,10.2118/215077-ms,2023,Madalimov,A Method of Reservoir Connectivity Analysis for Single- and Dual-Porosity/Dual-Permeability Models,excluded,other field
+C6,10.5220/0012174100003595,2023,Cui,Equidistant Reorder Operator for Cartesian Genetic Programming,excluded,other field
+C6,10.31673/2412-9070.2023.065457,2023,,Recognition of human emotions in real time,excluded,other field
+C6,10.1016/j.egyr.2023.03.058,2023,Feng,Redesign of common dc-link capacitors for dual-three phase machine drive system based on PWM sequence reorder,excluded,other field
+C6,10.31673/2412-9070.2023.013841,2023,,Using time series databases in edge computing architecture,excluded,other field
+A2,arXiv:2401.13361,2024,Karel J. in 't Hout,A note on the numerical approximation of Greeks for American-style options,excluded,other field
+C4,10.1089/jmxr.2024.0001,2024,Sarkar,"Feasibility, Adoption, and Utility of Augmented Reality in Lumbar Puncture Simulation by Medical Students: A Pilot Study",excluded,other field
+C6,10.26740/jeisbi.v5i2.59545,2024,Kurniawati,Forecasting Model of Ice Poci Tea Sales with Linear Regression Algorithm and Determination of Reorder Point Using Safety Stock and Reorder Point Methods,excluded,other field
+C4,10.46354/i3m.2024.emss.038,2024,,Innovative Extended Reality and Simulation-based Training for Control Room Operators in Industry,excluded,other field
+C4,10.54941/ahfe1005020,2024,Englebert,Rest-Frame Cueing for Cybersickness Mitigation in Virtual Reality Helicopter Flight Simulation,excluded,other field
+C4,10.1080/10304312.2024.2365875,2024,Morrison,XR support in the frame: the creative extended reality ecosystem in Australia,excluded,other field
+A6,arXiv:2512.06889,2025,Ximing Huang,AQUILA: A QUIC-Based Link Architecture for Resilient Long-Range UAV Communication,excluded,other field
+A4,arXiv:2510.07667,2025,Binzhe Yuan,An Energy-Efficient Edge Coprocessor for Neural Rendering with Explicit Data Reuse Strategies,excluded,other field
+C6,10.3390/math13020229,2025,Mutar,Dual Connectivity in Graphs,excluded,other field
+C4,10.1177/29941520251367055,2025,Konzelmann,Extended Reality—A Narrative Review of Current State and Best Use in Health Care Simulation,excluded,other field
+C4,10.54941/ahfe1006386,2025,Fussell,Human Factors Challenges for Extended Reality Aviation Training Simulation,excluded,other field
+C4,10.3102/ip.25.2189669,2025,Huang,Multi-User Extended Reality Simulation–Based Learning: A Systematic Review (Poster 6),excluded,other field
+A1,arXiv:2512.14002,2025,Chuanchao Gao,Real-Time Service Subscription and Adaptive Offloading Control in Vehicular Edge Computing,excluded,other field
+A1,arXiv:2612.09281,2026,Arslan Mumtaz,CONSENSUS: Secure Cooperative Positioning for Autonomous Systems,excluded,other field
+A1,arXiv:2612.22147,2026,Qiuheng Zhou,Feedback-Calibrated Predictive Multi-Link Control for Deadline-Reliable UAV TN/HAPS Connectivity,excluded,other field
+A3,arXiv:2612.33376,2026,Muzamil Raheman Shaik,On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications,excluded,other field
+C6,10.37373/jenius.v7i2.2319,2026,Febrianis,Optimasi pengendalian persediaan menggunakan metode reorder point dan reorder quantity di PT XYZ,excluded,other field
+A5,arXiv:2604.25857,2026,Felipe Arnholda,Slice Agent: Identifying and Isolating Slices in Shared Open Radio Unit,excluded,other field
+A4,arXiv:2611.00697,2026,Yifan Feng,Spatial Token Interleaving and Two-Pass BP Decoding for Semantic Image Transmission,excluded,other field
+C6,10.1016/j.isci.2026.115949,2026,Merritt,The dual interpretation of edge time series: Time-varying connectivity versus statistical interaction,excluded,other field
+C2,10.1103/cbc6-355k,2026,Lingstaedt,Thermal equilibrium and its breakdown in a digitally driven RLC mode,excluded,other field
